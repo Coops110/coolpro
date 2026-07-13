@@ -1,4 +1,4 @@
-# CoolPro — USA HVAC Directory (Astro)
+# AirProHQ — USA HVAC Directory (Astro)
 
 A fast, static, SEO-first HVAC contractor directory + cost-guide site.
 Built on **Astro**. Starts on the Texas Gulf Coast, architected to scale

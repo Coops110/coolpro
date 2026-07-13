@@ -1,8 +1,8 @@
 {
-  "name": "coolpro-hvac-directory",
+  "name": "airprohq-hvac-directory",
   "type": "module",
   "version": "1.0.0",
-  "description": "CoolPro — USA HVAC contractor directory + guides. Astro static site.",
+  "description": "AirProHQ — USA HVAC contractor directory + guides. Astro static site.",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
