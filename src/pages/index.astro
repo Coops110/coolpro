@@ -1,0 +1,148 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BizCard from '../components/BizCard.astro';
+import AdSlot from '../components/AdSlot.astro';
+import { SITE } from '../lib/site.js';
+import {
+  getSiteStats, getAllStates, getAllCities, getAllBusinesses, formatReviews,
+} from '../lib/data.js';
+import { guides } from '../lib/guides.js';
+import { organizationSchema, websiteSchema } from '../lib/schema.js';
+
+const stats = getSiteStats();
+const states = getAllStates();
+const cities = getAllCities();
+const topCities = cities.slice(0, 8);
+const featured = [...getAllBusinesses()]
+  .filter((b) => b.rating >= 4.7 && b.reviews >= 100)
+  .sort((a, b) => b.reviews - a.reviews)
+  .slice(0, 6);
+
+const schemas = [organizationSchema(), websiteSchema()];
+---
+<BaseLayout
+  title={`${SITE.name} — ${SITE.tagline}`}
+  description={SITE.description}
+  canonical="/"
+  schemas={schemas}
+>
+  <!-- HERO -->
+  <section style="background:linear-gradient(180deg,#FBF9F4 0%,#F4EFE4 100%);padding:4.5rem 0 3.5rem;position:relative;overflow:hidden;">
+    <div class="wrap" style="position:relative;z-index:2;">
+      <div style="max-width:720px;">
+        <span class="eyebrow">Free directory · {stats.states === 1 ? 'Launching in Texas' : `${stats.states} states`} · USA-wide</span>
+        <h1 style="font-size:clamp(2.2rem,5.5vw,3.8rem);margin:1rem 0 1rem;line-height:1.05;">
+          Find a trusted <span style="color:var(--ember);">HVAC pro</span> without the guesswork.
+        </h1>
+        <p style="font-size:1.15rem;color:var(--ink-soft);max-width:560px;">
+          Real ratings, real reviews and honest cost guides — so you can hire heating &amp;
+          cooling contractors with confidence. Always free for homeowners.
+        </p>
+
+        <!-- Search -->
+        <form action="/search/" method="get" style="margin-top:2rem;display:flex;max-width:540px;background:white;border:1px solid var(--line);border-radius:999px;padding:.4rem .4rem .4rem 1.3rem;box-shadow:var(--shadow-md);">
+          <input
+            type="text" name="q" placeholder="Search city, ZIP or company name…"
+            style="flex:1;border:none;outline:none;font-family:'Archivo',sans-serif;font-size:1rem;background:transparent;color:var(--ink);"
+          />
+          <button type="submit" class="btn btn-ember">Search</button>
+        </form>
+
+        <div style="margin-top:1.5rem;display:flex;gap:2rem;flex-wrap:wrap;">
+          <div><strong style="font-family:'Fraunces',serif;font-size:1.5rem;color:var(--ink);">{stats.businesses}</strong> <span style="color:var(--muted);font-size:.9rem;">contractors</span></div>
+          <div><strong style="font-family:'Fraunces',serif;font-size:1.5rem;color:var(--ink);">{stats.cities}</strong> <span style="color:var(--muted);font-size:.9rem;">cities</span></div>
+          <div><strong style="font-family:'Fraunces',serif;font-size:1.5rem;color:var(--ink);">{stats.avgRating}★</strong> <span style="color:var(--muted);font-size:.9rem;">avg rating</span></div>
+          <div><strong style="font-family:'Fraunces',serif;font-size:1.5rem;color:var(--ink);">{formatReviews(stats.totalReviews)}</strong> <span style="color:var(--muted);font-size:.9rem;">reviews</span></div>
+        </div>
+      </div>
+    </div>
+    <!-- decorative -->
+    <div style="position:absolute;top:-80px;right:-60px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(14,124,134,.14),transparent 70%);"></div>
+    <div style="position:absolute;bottom:-100px;right:180px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(228,87,46,.12),transparent 70%);"></div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section style="background:var(--ink);color:white;padding:1.25rem 0;">
+    <div class="wrap" style="display:flex;justify-content:space-around;flex-wrap:wrap;gap:1rem;font-size:.9rem;">
+      <span>✓ Independently sourced ratings</span>
+      <span>✓ Verified contact details</span>
+      <span>✓ Free cost guides — no sign-up</span>
+      <span>✓ 24/7 emergency pros flagged</span>
+    </div>
+  </section>
+
+  <!-- POPULAR CITIES -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Browse by location</span>
+        <h2>Popular HVAC markets</h2>
+        <p>Pick your city to see rated heating and cooling contractors near you.</p>
+      </div>
+      <div class="grid grid-4">
+        {topCities.map((c) => (
+          <a href={`/hvac/${c.stateSlug}/${c.citySlug}/`} style="text-decoration:none;">
+            <div class="biz-card" style="gap:.4rem;">
+              <div class="biz-name">{c.city}, {c.stateCode}</div>
+              <div style="color:var(--muted);font-size:.88rem;">{c.count} contractors · {c.avgRating}★ avg</div>
+              <span style="color:var(--ember);font-weight:600;font-size:.88rem;margin-top:.3rem;">View pros →</span>
+            </div>
+          </a>
+        ))}
+      </div>
+      <div class="mt-3">
+        <a href="/hvac/" class="btn btn-ink">Browse all locations →</a>
+      </div>
+    </div>
+  </section>
+
+  <AdSlot label="Advertisement" style="max-width:970px;" />
+
+  <!-- FEATURED PROS -->
+  <section class="section" style="background:#F4EFE4;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Highly rated</span>
+        <h2>Top-reviewed contractors</h2>
+        <p>Companies with the strongest track records across our directory.</p>
+      </div>
+      <div class="grid grid-3">
+        {featured.map((b) => <BizCard biz={b} />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDES -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Learn before you hire</span>
+        <h2>Free HVAC cost guides</h2>
+        <p>Plain-English answers to the questions homeowners actually ask — updated for 2026.</p>
+      </div>
+      <div class="grid grid-2">
+        {guides.map((g) => (
+          <a href={`/guides/${g.slug}/`} style="text-decoration:none;">
+            <div class="biz-card" style="gap:.6rem;">
+              <span class="badge badge-verified">Guide · {g.readTime} min</span>
+              <h3 class="biz-name" style="font-size:1.2rem;">{g.title}</h3>
+              <p class="biz-desc" style="-webkit-line-clamp:3;">{g.description}</p>
+              <span style="color:var(--ember);font-weight:600;font-size:.9rem;">Read guide →</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BAND -->
+  <section style="background:linear-gradient(135deg,var(--teal-dark),var(--teal));color:white;padding:3.5rem 0;">
+    <div class="wrap text-center">
+      <h2 style="color:white;font-size:2rem;">Own an HVAC company?</h2>
+      <p style="color:rgba(255,255,255,.85);max-width:520px;margin:.75rem auto 1.5rem;">
+        Get your business in front of homeowners searching for heating and cooling help in your area.
+      </p>
+      <a href="/list-your-business/" class="btn btn-ember">Get listed →</a>
+    </div>
+  </section>
+</BaseLayout>

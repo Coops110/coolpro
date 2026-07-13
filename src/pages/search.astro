@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { getAllBusinesses, getAllCities } from '../lib/data.js';
+
+// We ship a lightweight search index to the client for instant filtering.
+const businesses = getAllBusinesses().map((b) => ({
+  name: b.name, city: b.city, stateCode: b.stateCode, postalCode: b.postalCode,
+  slug: b.slug, citySlug: b.citySlug, stateSlug: b.stateSlug,
+  rating: b.rating, reviews: b.reviews, types: b.subtypes.join(' '),
+  open24: b.open24,
+}));
+const cities = getAllCities();
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Search', url: '/search/' },
+];
+---
+<BaseLayout
+  title="Search HVAC Contractors"
+  description="Search rated HVAC contractors by city, ZIP code or company name."
+  canonical="/search/"
+  noindex={true}
+>
+  <div class="wrap">
+    <Breadcrumbs items={crumbs} />
+    <div class="section-head" style="margin-top:1rem;">
+      <h1 style="font-size:clamp(1.8rem,4vw,2.4rem);">Search HVAC contractors</h1>
+    </div>
+
+    <input
+      id="q" type="text" placeholder="City, ZIP or company name…"
+      style="width:100%;max-width:560px;padding:.9rem 1.3rem;border:1px solid var(--line);border-radius:999px;font-family:'Archivo',sans-serif;font-size:1rem;outline:none;box-shadow:var(--shadow-sm);"
+    />
+
+    <div id="results" class="grid grid-3" style="margin-top:2rem;"></div>
+    <p id="empty" style="color:var(--muted);margin-top:2rem;display:none;">No matches. Try a city name or ZIP code.</p>
+  </div>
+
+  <script define:vars={{ businesses, cities }}>
+    const q = document.getElementById('q');
+    const results = document.getElementById('results');
+    const empty = document.getElementById('empty');
+
+    function stars(r) {
+      if (!r) return '<span style="color:var(--muted);font-size:.85rem;">New</span>';
+      const full = Math.round(r);
+      let s = '';
+      for (let i = 1; i <= 5; i++) s += `<span style="color:${i <= full ? '#E8A317' : '#D9D2C4'}">★</span>`;
+      return `${s} <strong>${r.toFixed(1)}</strong>`;
+    }
+
+    function render(list) {
+      if (!list.length) { results.innerHTML = ''; empty.style.display = 'block'; return; }
+      empty.style.display = 'none';
+      results.innerHTML = list.slice(0, 30).map((b) => `
+        <a href="/hvac/${b.stateSlug}/${b.citySlug}/${b.slug}/" style="text-decoration:none;">
+          <div class="biz-card" style="gap:.5rem;">
+            <h3 class="biz-name">${b.name}</h3>
+            <div style="color:var(--muted);font-size:.85rem;">📍 ${b.city}, ${b.stateCode} ${b.postalCode}</div>
+            <div style="font-size:.9rem;">${stars(b.rating)} <span style="color:var(--muted);">(${(b.reviews||0).toLocaleString()})</span></div>
+            ${b.open24 ? '<span class="badge badge-24">24/7</span>' : ''}
+          </div>
+        </a>`).join('');
+    }
+
+    function search(term) {
+      term = term.toLowerCase().trim();
+      if (!term) { render(businesses); return; }
+      render(businesses.filter((b) =>
+        `${b.name} ${b.city} ${b.stateCode} ${b.postalCode} ${b.types}`.toLowerCase().includes(term)
+      ));
+    }
+
+    // Pre-fill from ?q= param (homepage search box submits here)
+    const params = new URLSearchParams(location.search);
+    const initial = params.get('q') || '';
+    q.value = initial;
+    search(initial);
+    q.addEventListener('input', (e) => search(e.target.value));
+  </script>
+</BaseLayout>

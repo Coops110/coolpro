@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { guides } from '../../lib/guides.js';
+import { breadcrumbSchema } from '../../lib/schema.js';
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Cost Guides', url: '/guides/' },
+];
+const schemas = [breadcrumbSchema(crumbs)];
+---
+<BaseLayout
+  title="Free HVAC Cost Guides (2026) — Repair, Replacement & Hiring"
+  description="Honest, up-to-date HVAC cost guides for U.S. homeowners: system replacement, AC repair, furnace replacement and how to hire a contractor without overpaying."
+  canonical="/guides/"
+  schemas={schemas}
+>
+  <div class="wrap">
+    <Breadcrumbs items={crumbs} />
+    <div class="section-head" style="margin-top:1rem;">
+      <span class="eyebrow">Free · Updated 2026</span>
+      <h1 style="font-size:clamp(1.9rem,4vw,2.6rem);">HVAC cost &amp; hiring guides</h1>
+      <p>No sign-ups, no sales pitch — just the numbers and questions you need before you spend thousands on heating and cooling.</p>
+    </div>
+
+    <div class="grid grid-2">
+      {guides.map((g) => (
+        <a href={`/guides/${g.slug}/`} style="text-decoration:none;">
+          <div class="biz-card" style="gap:.7rem;">
+            <span class="badge badge-verified">Guide · {g.readTime} min read</span>
+            <h2 class="biz-name" style="font-size:1.3rem;">{g.title}</h2>
+            <p class="biz-desc" style="-webkit-line-clamp:3;">{g.description}</p>
+            <span style="color:var(--ember);font-weight:600;font-size:.9rem;">Read guide →</span>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <AdSlot label="Advertisement" style="max-width:970px;" />
+  </div>
+</BaseLayout>

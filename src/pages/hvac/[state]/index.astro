@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import BizCard from '../../../components/BizCard.astro';
+import AdSlot from '../../../components/AdSlot.astro';
+import {
+  getAllStates, getState, getCitiesByState, getBusinessesByState,
+} from '../../../lib/data.js';
+import { breadcrumbSchema } from '../../../lib/schema.js';
+
+export function getStaticPaths() {
+  return getAllStates().map((s) => ({ params: { state: s.stateSlug } }));
+}
+
+const { state } = Astro.params;
+const st = getState(state);
+const cities = getCitiesByState(state);
+const topBiz = getBusinessesByState(state).slice(0, 6);
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'HVAC Directory', url: '/hvac/' },
+  { name: st.state, url: `/hvac/${state}/` },
+];
+const schemas = [breadcrumbSchema(crumbs)];
+---
+<BaseLayout
+  title={`HVAC Contractors in ${st.state} — ${st.count} Rated Heating & Cooling Pros`}
+  description={`Compare ${st.count} HVAC contractors across ${st.cityCount} ${st.state} cities. Ratings, reviews, hours and contact details for local heating and cooling companies.`}
+  canonical={`/hvac/${state}/`}
+  schemas={schemas}
+>
+  <div class="wrap">
+    <Breadcrumbs items={crumbs} />
+    <div class="section-head" style="margin-top:1rem;">
+      <span class="eyebrow">{st.state}</span>
+      <h1 style="font-size:clamp(1.9rem,4vw,2.6rem);">HVAC contractors in {st.state}</h1>
+      <p>{st.count} rated heating and cooling companies across {st.cityCount} cities.</p>
+    </div>
+
+    <!-- Cities -->
+    <h2 style="font-size:1.4rem;margin-bottom:1rem;">Browse by city</h2>
+    <div class="grid grid-4" style="margin-bottom:2.5rem;">
+      {cities.map((c) => (
+        <a href={`/hvac/${state}/${c.citySlug}/`} style="text-decoration:none;">
+          <div class="biz-card" style="gap:.35rem;">
+            <div class="biz-name" style="font-size:1.05rem;">{c.city}</div>
+            <div style="color:var(--muted);font-size:.85rem;">{c.count} pros · {c.avgRating}★</div>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <AdSlot label="Advertisement" style="max-width:970px;" />
+
+    <!-- Top pros in state -->
+    <h2 style="font-size:1.4rem;margin:2rem 0 1rem;">Top-rated across {st.state}</h2>
+    <div class="grid grid-3">
+      {topBiz.map((b) => <BizCard biz={b} />)}
+    </div>
+  </div>
+</BaseLayout>

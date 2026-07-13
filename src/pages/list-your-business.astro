@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { SITE } from '../lib/site.js';
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'List Your Business', url: '/list-your-business/' },
+];
+---
+<BaseLayout
+  title="List Your HVAC Business — Get Found by Local Homeowners"
+  description="Add your HVAC company to CoolPro and reach homeowners searching for heating and cooling help in your area."
+  canonical="/list-your-business/"
+>
+  <div class="wrap-narrow">
+    <Breadcrumbs items={crumbs} />
+    <div class="section-head" style="margin-top:1rem;">
+      <span class="eyebrow">For contractors</span>
+      <h1 style="font-size:clamp(1.9rem,4vw,2.6rem);">Get your HVAC business found</h1>
+      <p>Reach homeowners actively searching for heating and cooling help in your city.</p>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:2.5rem;">
+      <div class="biz-card" style="text-align:center;"><div style="font-size:1.8rem;">🔎</div><strong style="color:var(--ink);">Local search traffic</strong><p style="font-size:.88rem;">Show up when nearby homeowners look for a pro.</p></div>
+      <div class="biz-card" style="text-align:center;"><div style="font-size:1.8rem;">⭐</div><strong style="color:var(--ink);">Showcase reviews</strong><p style="font-size:.88rem;">Your ratings, hours and services in one profile.</p></div>
+      <div class="biz-card" style="text-align:center;"><div style="font-size:1.8rem;">📞</div><strong style="color:var(--ink);">Direct calls</strong><p style="font-size:.88rem;">Click-to-call and booking links straight to you.</p></div>
+    </div>
+
+    <!-- Simple lead form (wire to Web3Forms / Formspree / your endpoint) -->
+    <form
+      action="https://api.web3forms.com/submit" method="POST"
+      style="background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:2rem;display:flex;flex-direction:column;gap:1rem;"
+    >
+      <!-- Replace with your Web3Forms access key -->
+      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_KEY" />
+      <input type="hidden" name="subject" value="New HVAC listing request — CoolPro" />
+      <input type="text" name="botcheck" style="display:none;" />
+
+      <label>Business name<input required name="business" style="width:100%;padding:.75rem 1rem;border:1px solid var(--line);border-radius:10px;margin-top:.3rem;" /></label>
+      <label>City &amp; State<input required name="location" style="width:100%;padding:.75rem 1rem;border:1px solid var(--line);border-radius:10px;margin-top:.3rem;" /></label>
+      <label>Phone<input required name="phone" type="tel" style="width:100%;padding:.75rem 1rem;border:1px solid var(--line);border-radius:10px;margin-top:.3rem;" /></label>
+      <label>Email<input required name="email" type="email" style="width:100%;padding:.75rem 1rem;border:1px solid var(--line);border-radius:10px;margin-top:.3rem;" /></label>
+      <label>Website (optional)<input name="website" type="url" style="width:100%;padding:.75rem 1rem;border:1px solid var(--line);border-radius:10px;margin-top:.3rem;" /></label>
+      <button type="submit" class="btn btn-ember" style="align-self:flex-start;">Request listing</button>
+    </form>
+
+    <p style="color:var(--muted);font-size:.85rem;margin-top:1rem;">
+      Or email us at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+    </p>
+  </div>
+</BaseLayout>

@@ -1,0 +1,27 @@
+---
+import { SITE } from '../lib/site.js';
+
+// A reusable ad slot. When adsensePublisherId is empty it renders a
+// labelled placeholder (so you can see ad positions during development),
+// and once you add your publisher ID + slot IDs it renders real units.
+const { slot = '', label = 'Advertisement', format = 'auto', style = '' } = Astro.props;
+const live = SITE.adsensePublisherId && slot;
+---
+<div class="ad-slot" style={style}>
+  <div class="ad-label">{label}</div>
+  {live ? (
+    <>
+      <ins
+        class="adsbygoogle"
+        style="display:block"
+        data-ad-client={SITE.adsensePublisherId}
+        data-ad-slot={slot}
+        data-ad-format={format}
+        data-full-width-responsive="true"
+      ></ins>
+      <script is:inline>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </>
+  ) : (
+    <div class="ad-placeholder">Ad slot — add your AdSense publisher &amp; slot ID to go live</div>
+  )}
+</div>

@@ -1,0 +1,52 @@
+---
+import { SITE } from '../lib/site.js';
+import { getAllStates, getCitiesByState } from '../lib/data.js';
+import { guides } from '../lib/guides.js';
+
+const states = getAllStates();
+// Show top cities from the primary launch state for internal linking
+const topState = states[0];
+const topCities = topState ? getCitiesByState(topState.stateSlug).slice(0, 6) : [];
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Cool<em>Pro</em></div>
+        <p style="font-size:.9rem;max-width:280px;">
+          A free, ad-supported directory of vetted HVAC contractors and honest heating
+          &amp; cooling cost guides for U.S. homeowners.
+        </p>
+      </div>
+
+      <div>
+        <h4>Cost Guides</h4>
+        {guides.map((g) => (
+          <a href={`/guides/${g.slug}/`}>{g.keyword.replace(/\b\w/g, (c) => c.toUpperCase())}</a>
+        ))}
+      </div>
+
+      <div>
+        <h4>Popular Cities</h4>
+        {topCities.map((c) => (
+          <a href={`/hvac/${c.stateSlug}/${c.citySlug}/`}>{`HVAC in ${c.city}, ${c.stateCode}`}</a>
+        ))}
+      </div>
+
+      <div>
+        <h4>Directory</h4>
+        <a href="/hvac/">Browse All States</a>
+        {states.map((s) => (
+          <a href={`/hvac/${s.stateSlug}/`}>{s.state}</a>
+        ))}
+        <a href="/guides/">All Guides</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© {year} {SITE.legalName}. Information is provided free for homeowners.</span>
+      <span>Listings sourced from public business profiles · Not affiliated with listed companies.</span>
+    </div>
+  </div>
+</footer>

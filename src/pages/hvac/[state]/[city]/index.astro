@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import BizCard from '../../../../components/BizCard.astro';
+import AdSlot from '../../../../components/AdSlot.astro';
+import { SITE } from '../../../../lib/site.js';
+import {
+  getAllCities, getCity, getBusinessesByCity, formatReviews,
+} from '../../../../lib/data.js';
+import {
+  breadcrumbSchema, itemListSchema, faqSchema,
+} from '../../../../lib/schema.js';
+
+export function getStaticPaths() {
+  return getAllCities().map((c) => ({
+    params: { state: c.stateSlug, city: c.citySlug },
+  }));
+}
+
+const { state, city } = Astro.params;
+const c = getCity(state, city);
+const businesses = getBusinessesByCity(state, city);
+const open24 = businesses.filter((b) => b.open24);
+
+const base = SITE.domain.replace(/\/$/, '');
+const cityUrl = `/hvac/${state}/${city}/`;
+const bizUrl = (b) => `${base}/hvac/${state}/${city}/${b.slug}/`;
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'HVAC Directory', url: '/hvac/' },
+  { name: c.state, url: `/hvac/${state}/` },
+  { name: c.city, url: cityUrl },
+];
+
+// City-specific FAQ (unique per page = SEO gold, also FAQ rich result)
+const faqs = [
+  {
+    q: `How many HVAC contractors are in ${c.city}, ${c.stateCode}?`,
+    a: `CoolPro lists ${c.count} rated HVAC contractors in ${c.city}, ${c.stateCode}, with an average customer rating of ${c.avgRating} stars across ${formatReviews(c.totalReviews)} reviews.`,
+  },
+  {
+    q: `Which ${c.city} HVAC companies offer 24/7 emergency service?`,
+    a: open24.length
+      ? `${open24.length} contractors in ${c.city} advertise round-the-clock emergency service, including ${open24.slice(0, 3).map((b) => b.name).join(', ')}.`
+      : `Availability varies — call any listed contractor to confirm emergency and after-hours service in ${c.city}.`,
+  },
+  {
+    q: `How much does HVAC repair cost in ${c.city}?`,
+    a: `Most AC repairs run $150–$650 and a full system replacement runs $5,000–$12,500 nationally. See our free cost guides for a full breakdown before you request a quote.`,
+  },
+];
+
+const schemas = [
+  breadcrumbSchema(crumbs),
+  itemListSchema(businesses, bizUrl),
+  faqSchema(faqs),
+];
+---
+<BaseLayout
+  title={`${c.count} Best HVAC Contractors in ${c.city}, ${c.stateCode} (2026)`}
+  description={`Compare ${c.count} rated HVAC contractors in ${c.city}, ${c.stateCode}. Reviews, hours, 24/7 emergency service and direct contact for local heating & cooling pros.`}
+  canonical={cityUrl}
+  schemas={schemas}
+>
+  <div class="wrap">
+    <Breadcrumbs items={crumbs} />
+
+    <div class="section-head" style="margin-top:1rem;">
+      <span class="eyebrow">{c.city}, {c.stateCode}</span>
+      <h1 style="font-size:clamp(1.9rem,4vw,2.6rem);">
+        Best HVAC contractors in {c.city}, {c.stateCode}
+      </h1>
+      <p>
+        {c.count} rated heating &amp; cooling pros · {c.avgRating}★ average ·
+        {formatReviews(c.totalReviews)} reviews
+        {open24.length ? ` · ${open24.length} offer 24/7 service` : ''}
+      </p>
+    </div>
+
+    <!-- Intro copy for SEO / helpful content -->
+    <p style="max-width:720px;color:var(--ink-soft);margin-bottom:2rem;">
+      Whether you need an emergency AC repair in the {c.city} heat or a planned furnace
+      replacement, this list gathers local HVAC contractors with their ratings, hours
+      and contact details in one place. Compare a few before you book — and read our
+      <a href="/guides/hiring-an-hvac-contractor/">hiring checklist</a> first.
+    </p>
+
+    <!-- Listings -->
+    <div class="grid grid-3">
+      {businesses.map((b, i) => (
+        <>
+          <BizCard biz={b} />
+          {i === 5 && (
+            <div style="grid-column:1/-1;">
+              <AdSlot label="Advertisement" style="max-width:970px;" />
+            </div>
+          )}
+        </>
+      ))}
+    </div>
+
+    <!-- FAQ -->
+    <section class="section">
+      <h2 style="font-size:1.6rem;margin-bottom:1.25rem;">
+        HVAC in {c.city}: common questions
+      </h2>
+      {faqs.map((f) => (
+        <div class="faq-item">
+          <h3>{f.q}</h3>
+          <p>{f.a}</p>
+        </div>
+      ))}
+    </section>
+
+    <!-- Cross-link to guides -->
+    <section style="background:#F4EFE4;border-radius:var(--radius-lg);padding:2rem;margin-bottom:3rem;">
+      <h2 style="font-size:1.35rem;margin-bottom:.5rem;">Before you call around</h2>
+      <p style="color:var(--ink-soft);margin-bottom:1rem;">Know the fair price so no one oversells you.</p>
+      <div style="display:flex;gap:.75rem;flex-wrap:wrap;">
+        <a href="/guides/hvac-replacement-cost/" class="btn btn-ink">HVAC cost guide</a>
+        <a href="/guides/ac-repair-cost/" class="btn btn-ghost">AC repair costs</a>
+        <a href="/guides/hiring-an-hvac-contractor/" class="btn btn-ghost">How to hire</a>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

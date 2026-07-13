@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Don't index the internal search results
+Disallow: /search/
+
+Sitemap: https://coolprohvac.com/sitemap.xml

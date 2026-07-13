@@ -1,0 +1,155 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../../components/Breadcrumbs.astro';
+import BizCard from '../../../../components/BizCard.astro';
+import Stars from '../../../../components/Stars.astro';
+import AdSlot from '../../../../components/AdSlot.astro';
+import { SITE } from '../../../../lib/site.js';
+import {
+  getAllBusinesses, getBusiness, getBusinessesByCity, getCity,
+} from '../../../../lib/data.js';
+import { breadcrumbSchema, businessSchema } from '../../../../lib/schema.js';
+
+export function getStaticPaths() {
+  return getAllBusinesses().map((b) => ({
+    params: { state: b.stateSlug, city: b.citySlug, business: b.slug },
+  }));
+}
+
+const { state, city, business } = Astro.params;
+const b = getBusiness(state, city, business);
+const c = getCity(state, city);
+const nearby = getBusinessesByCity(state, city).filter((x) => x.slug !== b.slug).slice(0, 3);
+
+const base = SITE.domain.replace(/\/$/, '');
+const url = `${base}/hvac/${state}/${city}/${business}/`;
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'HVAC Directory', url: '/hvac/' },
+  { name: b.state, url: `/hvac/${state}/` },
+  { name: b.city, url: `/hvac/${state}/${city}/` },
+  { name: b.name, url: `/hvac/${state}/${city}/${business}/` },
+];
+
+const schemas = [breadcrumbSchema(crumbs), businessSchema(b, url)];
+
+const days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const mapEmbed = b.lat && b.lng
+  ? `https://maps.google.com/maps?q=${b.lat},${b.lng}&z=14&output=embed`
+  : null;
+---
+<BaseLayout
+  title={`${b.name} — HVAC in ${b.city}, ${b.stateCode}`}
+  description={b.description || `${b.name} is an HVAC contractor in ${b.city}, ${b.stateCode}. See ratings, hours, services and contact details.`}
+  canonical={`/hvac/${state}/${city}/${business}/`}
+  schemas={schemas}
+  type="article"
+>
+  <div class="wrap">
+    <Breadcrumbs items={crumbs} />
+
+    <div style="display:grid;grid-template-columns:1fr 340px;gap:2.5rem;align-items:start;margin-top:1rem;">
+      <!-- MAIN -->
+      <div>
+        <div style="display:flex;gap:.5rem;margin-bottom:.75rem;flex-wrap:wrap;">
+          {b.reviews >= 300 && b.rating >= 4.7 && <span class="badge badge-top">★ Top Rated</span>}
+          {b.open24 && <span class="badge badge-24">24/7 Emergency</span>}
+          <span class="badge badge-verified">{b.primaryType}</span>
+        </div>
+
+        <h1 style="font-size:clamp(1.9rem,4vw,2.6rem);margin-bottom:.5rem;">{b.name}</h1>
+        <div style="display:flex;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1rem;">
+          <Stars rating={b.rating} reviews={b.reviews} />
+          <span style="color:var(--muted);">📍 {b.address}</span>
+        </div>
+
+        {b.description && (
+          <p style="font-size:1.08rem;color:var(--ink-soft);margin-bottom:1.5rem;max-width:640px;">
+            {b.description}
+          </p>
+        )}
+
+        <!-- Services -->
+        <h2 style="font-size:1.3rem;margin:1.5rem 0 .75rem;">Services</h2>
+        <div class="biz-tags" style="margin-bottom:1.5rem;">
+          {b.subtypes.map((t) => <span class="biz-tag" style="font-size:.85rem;padding:.35rem .8rem;">{t}</span>)}
+        </div>
+
+        <AdSlot label="Advertisement" style="max-width:728px;margin:2rem 0;" />
+
+        <!-- Hours -->
+        {b.hours && (
+          <>
+            <h2 style="font-size:1.3rem;margin:1.5rem 0 .75rem;">Business hours</h2>
+            <table style="width:100%;max-width:420px;border-collapse:collapse;margin-bottom:1.5rem;">
+              {days.filter((d) => b.hours[d]).map((d) => {
+                const t = b.hours[d][0];
+                const color = t === 'Closed' ? '#C13F1C' : t === 'Open 24 hours' ? 'var(--teal-dark)' : 'var(--ink)';
+                return (
+                  <tr style="border-bottom:1px solid var(--line);">
+                    <td style="padding:.6rem 0;color:var(--muted);">{d}</td>
+                    <td style={`padding:.6rem 0;text-align:right;font-weight:600;color:${color};`}>{t}</td>
+                  </tr>
+                );
+              })}
+            </table>
+          </>
+        )}
+
+        <!-- Map -->
+        {mapEmbed && (
+          <>
+            <h2 style="font-size:1.3rem;margin:1.5rem 0 .75rem;">Location</h2>
+            <iframe
+              src={mapEmbed}
+              width="100%" height="320" style="border:0;border-radius:var(--radius);"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              title={`Map of ${b.name}`}
+            ></iframe>
+          </>
+        )}
+      </div>
+
+      <!-- SIDEBAR / CONTACT CARD -->
+      <aside style="position:sticky;top:84px;">
+        <div class="biz-card" style="gap:1rem;">
+          <h2 style="font-size:1.15rem;font-family:'Archivo',sans-serif;font-weight:700;">Contact {b.name.split(' ')[0]}</h2>
+
+          <a href={`tel:${b.phoneRaw}`} class="btn btn-ember" style="width:100%;">📞 {b.phone}</a>
+          {b.booking && <a href={b.booking} target="_blank" rel="nofollow noopener" class="btn btn-teal" style="width:100%;">📅 Book online</a>}
+          {b.website && <a href={b.website} target="_blank" rel="nofollow noopener" class="btn btn-ghost" style="width:100%;">🌐 Visit website</a>}
+
+          <div style="border-top:1px solid var(--line);padding-top:1rem;display:flex;flex-direction:column;gap:.6rem;font-size:.9rem;">
+            <div><strong style="color:var(--ink);">Address</strong><br/><span style="color:var(--ink-soft);">{b.address}</span></div>
+            {b.email && <div><strong style="color:var(--ink);">Email</strong><br/><a href={`mailto:${b.email}`} style="word-break:break-all;">{b.email}</a></div>}
+            <div><strong style="color:var(--ink);">Serving</strong><br/><a href={`/hvac/${state}/${city}/`}>{b.city}, {b.stateCode}</a></div>
+          </div>
+        </div>
+
+        <div style="background:#F4EFE4;border-radius:var(--radius);padding:1.25rem;margin-top:1rem;font-size:.9rem;">
+          <strong style="color:var(--ink);display:block;margin-bottom:.4rem;">Know the fair price</strong>
+          <p style="color:var(--ink-soft);margin-bottom:.75rem;">Check typical costs before you request a quote.</p>
+          <a href="/guides/hvac-replacement-cost/" style="color:var(--ember);font-weight:600;">HVAC cost guide →</a>
+        </div>
+      </aside>
+    </div>
+
+    <!-- NEARBY -->
+    {nearby.length > 0 && (
+      <section class="section">
+        <h2 style="font-size:1.5rem;margin-bottom:1.25rem;">More HVAC pros in {b.city}</h2>
+        <div class="grid grid-3">
+          {nearby.map((n) => <BizCard biz={n} />)}
+        </div>
+      </section>
+    )}
+  </div>
+
+  <style>
+    @media (max-width: 900px) {
+      aside { position: static !important; }
+      div[style*="grid-template-columns:1fr 340px"] { grid-template-columns: 1fr !important; }
+    }
+  </style>
+</BaseLayout>

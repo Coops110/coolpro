@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Page Not Found" description="The page you're looking for doesn't exist." noindex={true}>
+  <div class="wrap text-center" style="padding:5rem 0;">
+    <h1 style="font-size:4rem;color:var(--ember);">404</h1>
+    <p style="font-size:1.2rem;margin:1rem 0 2rem;">We couldn't find that page.</p>
+    <div style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap;">
+      <a href="/" class="btn btn-ink">Home</a>
+      <a href="/hvac/" class="btn btn-ghost">Find a Pro</a>
+      <a href="/guides/" class="btn btn-ghost">Cost Guides</a>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import AdSlot from '../../components/AdSlot.astro';
+import { getAllStates, getCitiesByState, getSiteStats } from '../../lib/data.js';
+import { breadcrumbSchema } from '../../lib/schema.js';
+
+const states = getAllStates();
+const stats = getSiteStats();
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'HVAC Directory', url: '/hvac/' },
+];
+const schemas = [breadcrumbSchema(crumbs)];
+---
+<BaseLayout
+  title="HVAC Contractor Directory — Find Heating & Cooling Pros by State"
+  description={`Browse ${stats.businesses} vetted HVAC contractors across ${stats.cities} U.S. cities. Find rated heating and cooling companies near you.`}
+  canonical="/hvac/"
+  schemas={schemas}
+>
+  <div class="wrap">
+    <Breadcrumbs items={crumbs} />
+    <div class="section-head" style="margin-top:1rem;">
+      <span class="eyebrow">Directory</span>
+      <h1 style="font-size:clamp(1.9rem,4vw,2.6rem);">Find HVAC contractors near you</h1>
+      <p>Choose your state to browse rated heating and cooling pros by city.</p>
+    </div>
+
+    <div class="grid grid-3" style="margin-bottom:2rem;">
+      {states.map((s) => {
+        const cities = getCitiesByState(s.stateSlug).slice(0, 5);
+        return (
+          <div class="biz-card">
+            <div class="biz-card-head">
+              <h2 class="biz-name" style="font-size:1.3rem;">
+                <a href={`/hvac/${s.stateSlug}/`}>{s.state}</a>
+              </h2>
+              <span class="badge badge-verified">{s.count} pros</span>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:.15rem;">
+              {cities.map((c) => (
+                <a href={`/hvac/${s.stateSlug}/${c.citySlug}/`} style="font-size:.92rem;color:var(--ink-soft);">
+                  {c.city} <span style="color:var(--muted);">({c.count})</span>
+                </a>
+              ))}
+              <a href={`/hvac/${s.stateSlug}/`} style="color:var(--ember);font-weight:600;font-size:.88rem;margin-top:.3rem;">
+                All {s.cityCount} cities →
+              </a>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+
+    <AdSlot label="Advertisement" style="max-width:970px;" />
+
+    <!-- Expansion note for SEO copy -->
+    <section class="section-sm" style="border-top:1px solid var(--line);margin-top:2rem;">
+      <div class="wrap-narrow" style="padding:0;">
+        <h2 style="font-size:1.4rem;margin-bottom:.75rem;">Growing across the United States</h2>
+        <p style="color:var(--ink-soft);">
+          CoolPro is expanding city by city. We started on the Texas Gulf Coast and are
+          adding new metros every month. Looking for a contractor in a city we haven't
+          covered yet? Our <a href="/guides/">cost guides</a> and
+          <a href="/guides/hiring-an-hvac-contractor/">hiring checklist</a> work
+          anywhere in the country.
+        </p>
+      </div>
+    </section>
+  </div>
+</BaseLayout>

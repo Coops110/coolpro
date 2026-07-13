@@ -1,0 +1,112 @@
+[
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "league-city",
+    "city": "League City",
+    "count": 16,
+    "avgRating": 4.7,
+    "totalReviews": 8171
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "texas-city",
+    "city": "Texas City",
+    "count": 14,
+    "avgRating": 4.6,
+    "totalReviews": 1058
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "dickinson",
+    "city": "Dickinson",
+    "count": 11,
+    "avgRating": 4.9,
+    "totalReviews": 2102
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "santa-fe",
+    "city": "Santa Fe",
+    "count": 10,
+    "avgRating": 4.9,
+    "totalReviews": 2826
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "la-marque",
+    "city": "La Marque",
+    "count": 2,
+    "avgRating": 4.3,
+    "totalReviews": 20
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "galveston",
+    "city": "Galveston",
+    "count": 1,
+    "avgRating": 4.9,
+    "totalReviews": 428
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "hitchcock",
+    "city": "Hitchcock",
+    "count": 1,
+    "avgRating": 4.9,
+    "totalReviews": 169
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "bacliff",
+    "city": "Bacliff",
+    "count": 1,
+    "avgRating": 4.0,
+    "totalReviews": 1
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "san-leon",
+    "city": "San Leon",
+    "count": 1,
+    "avgRating": 2.7,
+    "totalReviews": 7
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "kemah",
+    "city": "Kemah",
+    "count": 1,
+    "avgRating": 5.0,
+    "totalReviews": 55
+  },
+  {
+    "stateSlug": "texas",
+    "stateCode": "TX",
+    "state": "Texas",
+    "citySlug": "pasadena",
+    "city": "Pasadena",
+    "count": 1,
+    "avgRating": 5.0,
+    "totalReviews": 171
+  }
+]

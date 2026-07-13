@@ -1,0 +1,2912 @@
+[
+  {
+    "slug": "heating-cooling-experts-texas-city",
+    "name": "Heating & Cooling Experts Texas City",
+    "phone": "+1 409-737-7979",
+    "phoneRaw": "+14097377979",
+    "website": "",
+    "address": "2454 Texas Ave, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 4.6,
+    "reviews": 11,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning system supplier",
+      "Heating contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.3840981,
+    "lng": -94.9305011,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "6AM-8:30PM"
+      ],
+      "Tuesday": [
+        "6AM-8:30PM"
+      ],
+      "Wednesday": [
+        "6AM-8:30PM"
+      ],
+      "Thursday": [
+        "6AM-8:30PM"
+      ],
+      "Friday": [
+        "6AM-8:30PM"
+      ],
+      "Saturday": [
+        "6AM-8:30PM"
+      ],
+      "Sunday": [
+        "6AM-8:30PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "georges-air-conditioning-llc",
+    "name": "George's Air Conditioning, LLC",
+    "phone": "+1 409-750-7502",
+    "phoneRaw": "+14097507502",
+    "website": "https://www.georgesacservice.com/",
+    "address": "606 Gulf Fwy, Texas City, TX 77591",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77591",
+    "rating": 4.8,
+    "reviews": 346,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Air conditioning repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "If you're in need of an HVAC company in Dickinson, TX, look no further than George's Air Conditioning. Call today!",
+    "email": "gac@georgesacservices.com",
+    "lat": 29.3891605,
+    "lng": -95.01853039999999,
+    "booking": "https://book.servicetitan.com/mp3hs9fe9uqgp9d7tlt6nx1g",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "knights-ac-heating-llc",
+    "name": "Knights A/C & Heating LLC",
+    "phone": "+1 409-750-3336",
+    "phoneRaw": "+14097503336",
+    "website": "http://www.knightsacandheat.com/",
+    "address": "117 13th Ave N, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 5.0,
+    "reviews": 141,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Get in touch with Knights A/C & Heating for heating and air conditioning solutions in Texas City, TX. Contact us today for expert service.",
+    "email": "knightsac.llc@gmail.com",
+    "lat": 29.3970195,
+    "lng": -94.8958808,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "arnolds-ac-and-heating-llc",
+    "name": "Arnold's AC and Heating, LLC.",
+    "phone": "+1 409-939-6118",
+    "phoneRaw": "+14099396118",
+    "website": "http://arnoldcooling.com/",
+    "address": "1426 14th Ave N, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 4.9,
+    "reviews": 103,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "lemonad@jovanny.ru",
+    "lat": 29.3983527,
+    "lng": -94.9158099,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-6PM"
+      ],
+      "Tuesday": [
+        "8AM-6PM"
+      ],
+      "Wednesday": [
+        "8AM-6PM"
+      ],
+      "Thursday": [
+        "8AM-6PM"
+      ],
+      "Friday": [
+        "8AM-6PM"
+      ],
+      "Saturday": [
+        "8AM-2PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "lrt-air-conditioning-heating",
+    "name": "LRT Air Conditioning & Heating",
+    "phone": "+1 409-256-6008",
+    "phoneRaw": "+14092566008",
+    "website": "http://www.airconditioningtexascitytx.com/",
+    "address": "4802 FM1765, Texas City, TX 77591",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77591",
+    "rating": 4.7,
+    "reviews": 89,
+    "subtypes": [
+      "Air conditioning repair service"
+    ],
+    "primaryType": "Air conditioning repair service",
+    "description": "For prompt HVAC services, give us a call at LRT Air Conditioning and Heating!",
+    "email": "lrtairandheat@hotmail.com",
+    "lat": 29.3793705,
+    "lng": -94.9651995,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-6PM"
+      ],
+      "Tuesday": [
+        "8AM-6PM"
+      ],
+      "Wednesday": [
+        "8AM-6PM"
+      ],
+      "Thursday": [
+        "8AM-6PM"
+      ],
+      "Friday": [
+        "8AM-6PM"
+      ],
+      "Saturday": [
+        "8:30AM-2PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "best-in-texas-air-conditioning-refrigeration-inc",
+    "name": "Best In Texas Air Conditioning & Refrigeration INC",
+    "phone": "+1 281-777-4043",
+    "phoneRaw": "+12817774043",
+    "website": "",
+    "address": "5114 Casa Grande St, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 5.0,
+    "reviews": 57,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.4566297,
+    "lng": -95.03604469999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "a-teams-ac-heating-llc",
+    "name": "A-Team's A/C & Heating, LLC",
+    "phone": "+1 281-838-6167",
+    "phoneRaw": "+12818386167",
+    "website": "http://ateamsac.com/",
+    "address": "3734 Magnolia Ridge, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.9,
+    "reviews": 99,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Comments from our customers about the quality of our work and team near League City,  TX",
+    "email": "ateams4ac@gmail.com",
+    "lat": 29.5034934,
+    "lng": -95.13983999999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "burts-air-conditioning-heating-services",
+    "name": "Burt's Air Conditioning & Heating Services",
+    "phone": "+1 409-206-9713",
+    "phoneRaw": "+14092069713",
+    "website": "",
+    "address": "2717 34th Ave N, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 4.7,
+    "reviews": 3,
+    "subtypes": [
+      "Heating contractor"
+    ],
+    "primaryType": "Heating contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.4144465,
+    "lng": -94.9347059,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-8PM"
+      ],
+      "Tuesday": [
+        "8AM-8PM"
+      ],
+      "Wednesday": [
+        "8AM-8PM"
+      ],
+      "Thursday": [
+        "8AM-8PM"
+      ],
+      "Friday": [
+        "8AM-8PM"
+      ],
+      "Saturday": [
+        "8AM-8PM"
+      ],
+      "Sunday": [
+        "8AM-8PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "bobs-air-conditioning-heating-electrical",
+    "name": "Bob's Air Conditioning, Heating & Electrical",
+    "phone": "+1 281-969-4321",
+    "phoneRaw": "+12819694321",
+    "website": "https://bobsacandheat.com/",
+    "address": "305 Houston Ave, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.9,
+    "reviews": 658,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning repair service",
+      "Air duct cleaning service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "bpimentel@bobsacandheat.com",
+    "lat": 29.5095515,
+    "lng": -95.0952775,
+    "booking": "https://book.servicetitan.com/ex6rl94uh7o08p1n0tyc76q6",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "southcoast-heat-air",
+    "name": "SouthCoast Heat & Air",
+    "phone": "+1 346-326-2665",
+    "phoneRaw": "+13463262665",
+    "website": "https://ashandb.com/our-company/southcoast-santafe/",
+    "address": "5712 Highland Rd, Santa Fe, TX 77517",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77517",
+    "rating": 4.9,
+    "reviews": 360,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Air conditioning repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "When Texas heat hits, you don\u2019t want guesswork\u2014you want fast, reliable service from technicians who know Pearland\u2019s climate and homes. Our local team is",
+    "email": "info@ashandb.com",
+    "lat": 29.3604102,
+    "lng": -95.1277416,
+    "booking": "https://book.servicetitan.com/q6eycph7g8hoq258nah6ao2u",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "j-tullos-services",
+    "name": "J. Tullos Services",
+    "phone": "+1 832-279-7839",
+    "phoneRaw": "+18322797839",
+    "website": "http://jtullosservices.com/",
+    "address": "2011 Deats Rd, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 5.0,
+    "reviews": 317,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning repair service",
+      "Heating contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "J. Tullos Services is your premier AC contractor League City, TX, providing expert installation, replacement, and maintenance for your air conditioning needs.",
+    "email": "j.tullosservices@gmail.com",
+    "lat": 29.4648354,
+    "lng": -95.0647796,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "9AM-5PM"
+      ],
+      "Tuesday": [
+        "9AM-5PM"
+      ],
+      "Wednesday": [
+        "9AM-5PM"
+      ],
+      "Thursday": [
+        "9AM-5PM"
+      ],
+      "Friday": [
+        "9AM-5PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "league-city-heating-and-air-conditioning",
+    "name": "League City Heating And Air Conditioning",
+    "phone": "+1 254-325-4867",
+    "phoneRaw": "+12543254867",
+    "website": "",
+    "address": "2750 E League City Pkwy, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.5,
+    "reviews": 15,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.507905,
+    "lng": -95.0406225,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-8:30PM"
+      ],
+      "Tuesday": [
+        "7AM-8:30PM"
+      ],
+      "Wednesday": [
+        "7AM-8:30PM"
+      ],
+      "Thursday": [
+        "7AM-8:30PM"
+      ],
+      "Friday": [
+        "7AM-8:30PM"
+      ],
+      "Saturday": [
+        "7AM-8:30PM"
+      ],
+      "Sunday": [
+        "7AM-8:30PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "turbo-plumbing-air-conditioning-electrical-hvac-repair",
+    "name": "Turbo Plumbing , Air Conditioning, Electrical & HVAC Repair",
+    "phone": "+1 281-984-5315",
+    "phoneRaw": "+12819845315",
+    "website": "https://turbohomeservices.com/",
+    "address": "2002 11th Ave N, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 4.1,
+    "reviews": 8,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Air duct cleaning service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Get expert heating system installation from Turbo Home Services in Houston. We ensure warmth, safety, and energy efficiency. Contact us now!",
+    "email": "roy@turbohomeservices.com",
+    "lat": 29.3955969,
+    "lng": -94.9245452,
+    "booking": "https://turbohomeservices.com/",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "first-class-mini-split-installers",
+    "name": "First Class Mini Split Installers",
+    "phone": "+1 409-419-4394",
+    "phoneRaw": "+14094194394",
+    "website": "https://firstclassminisplitinstallers.com/mini-split-installation-dickinson-tx/",
+    "address": "2290 Dickinson Ave, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 5.0,
+    "reviews": 12,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Mini split systems, also known as ductless systems, are a popular option for heating and cooling individual rooms or spaces within a home.",
+    "email": "info@firstclassminisplitinstallers.com",
+    "lat": 29.4799875,
+    "lng": -95.04751329999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "roberts-air-llc",
+    "name": "Roberts Air, LLC",
+    "phone": "+1 409-402-0508",
+    "phoneRaw": "+14094020508",
+    "website": "http://www.robertsairllc.com/",
+    "address": "1413 23rd St, Galveston, TX 77550",
+    "city": "Galveston",
+    "citySlug": "galveston",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77550",
+    "rating": 4.9,
+    "reviews": 428,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Furnace repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Click here now for AC repair, installation and maintenance services in Galveston, TX? Look no further than Roberts Air! Our experienced team is dedicated to providing top-notch installation, maintenance, and repair servi",
+    "email": "robertsairllc@gmail.com",
+    "lat": 29.2957884,
+    "lng": -94.7908336,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "doctor-cool-professor-heat",
+    "name": "Doctor Cool & Professor Heat",
+    "phone": "+1 281-338-8751",
+    "phoneRaw": "+12813388751",
+    "website": "https://doctorcool.com/",
+    "address": "1300 FM 646 Rd, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.7,
+    "reviews": 1439,
+    "subtypes": [
+      "Air conditioning contractor",
+      "Air conditioning repair service",
+      "Heating contractor"
+    ],
+    "primaryType": "Air conditioning contractor",
+    "description": "Schedule an appointment with Doctor Cool today! Get a fast response in Missouri City, TX, from the air conditioning and heating experts at Doctor Cool!",
+    "email": "jdbarry@doctorcool.com",
+    "lat": 29.471447,
+    "lng": -95.081139,
+    "booking": "https://www.doctorcool.com/contact-us/",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "baker-distributing-company",
+    "name": "Baker Distributing Company",
+    "phone": "+1 409-948-2800",
+    "phoneRaw": "+14099482800",
+    "website": "http://www.bakerdist.com/",
+    "address": "831 TX-146, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 3.9,
+    "reviews": 16,
+    "subtypes": [
+      "Heating equipment supplier",
+      "Air filter supplier",
+      "Commercial refrigerator supplier"
+    ],
+    "primaryType": "Heating equipment supplier",
+    "description": "Explore Carrier HVAC systems and products from Air Army. Quality heating and cooling solutions for your home.",
+    "email": "ttidwell@bakerdist.com",
+    "lat": 29.3912955,
+    "lng": -94.9514511,
+    "booking": "",
+    "hours": {
+      "Sunday": [
+        "Closed"
+      ],
+      "Monday": [
+        "7:30AM-5PM"
+      ],
+      "Tuesday": [
+        "7:30AM-5PM"
+      ],
+      "Wednesday": [
+        "7:30AM-5AM"
+      ],
+      "Thursday": [
+        "7:30AM-5PM"
+      ],
+      "Friday": [
+        "7:30AM-5PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "turbo-air-conditioning-repair-league-city",
+    "name": "Turbo Air Conditioning Repair League City",
+    "phone": "+1 281-984-5391",
+    "phoneRaw": "+12819845391",
+    "website": "https://turbohomeservices.com/",
+    "address": "2220 Gulf Fwy S, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 5.0,
+    "reviews": 13,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Get expert heating system installation from Turbo Home Services in Houston. We ensure warmth, safety, and energy efficiency. Contact us now!",
+    "email": "roy@turbohomeservices.com",
+    "lat": 29.481883,
+    "lng": -95.1003097,
+    "booking": "https://book.servicetitan.com/b87lgzipbc0jnbj5zumks9d3",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "vanderford-air-plumbing",
+    "name": "Vanderford Air & Plumbing",
+    "phone": "+1 281-344-2553",
+    "phoneRaw": "+12813442553",
+    "website": "https://www.vanderfordair.com/",
+    "address": "207 FM 646 Rd, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 4.8,
+    "reviews": 1500,
+    "subtypes": [
+      "HVAC contractor",
+      "Plumber"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Whether you own a home or run a business, Vanderford Air has the expertise to make sure you\u2019re safe and comfortable year-round!",
+    "email": "robert@vanderfordmechanical.com",
+    "lat": 29.4791604,
+    "lng": -95.0708894,
+    "booking": "https://book.servicetitan.com/wsf3t7a3x6ee0y71ctvfp6qa",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "weeks-service-company",
+    "name": "Weeks Service Company",
+    "phone": "+1 832-862-3705",
+    "phoneRaw": "+18328623705",
+    "website": "https://weeksservicecompany.com/",
+    "address": "1306 State Hwy 3, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.9,
+    "reviews": 5348,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Electrician"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Has your AC unit kicked the bucket? Weeks Service Company can help you with our air conditioning installation services. Call now 346-595-7575 and book an appointment.",
+    "email": "john@gmail.com",
+    "lat": 29.4957034,
+    "lng": -95.0830107,
+    "booking": "https://book.servicetitan.com/j8ryq9z3ioqa3tpowfi69voe",
+    "hours": {
+      "Monday": [
+        "7AM-5PM"
+      ],
+      "Tuesday": [
+        "7AM-5PM"
+      ],
+      "Wednesday": [
+        "7AM-5PM"
+      ],
+      "Thursday": [
+        "7AM-5PM"
+      ],
+      "Friday": [
+        "7AM-5PM"
+      ],
+      "Saturday": [
+        "7:30AM-2PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "affordable-air-heat",
+    "name": "Affordable Air & Heat",
+    "phone": "+1 409-925-8275",
+    "phoneRaw": "+14099258275",
+    "website": "http://www.affordableairtx.com/",
+    "address": "14310 Hwy 6, Santa Fe, TX 77517",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77517",
+    "rating": 4.8,
+    "reviews": 383,
+    "subtypes": [
+      "Air conditioning contractor"
+    ],
+    "primaryType": "Air conditioning contractor",
+    "description": "Reliable, Affordable and professional HVAC services in Galveston county, Texas!",
+    "email": "service@affordableairtx.com",
+    "lat": 29.3833346,
+    "lng": -95.1191573,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "aairco-service-company",
+    "name": "Aairco Service Company",
+    "phone": "+1 832-425-4093",
+    "phoneRaw": "+18324254093",
+    "website": "http://aaircoservicecompany.com/",
+    "address": "2002 Yorktown Ct N, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.9,
+    "reviews": 120,
+    "subtypes": [
+      "Air conditioning contractor",
+      "Furnace repair service"
+    ],
+    "primaryType": "Air conditioning contractor",
+    "description": "",
+    "email": "eric@aaircoservice.com",
+    "lat": 29.4927311,
+    "lng": -95.116277,
+    "booking": "https://www.aaircoservicecompany.com/contact-us/",
+    "hours": {
+      "Monday": [
+        "8AM-8PM"
+      ],
+      "Tuesday": [
+        "8AM-8PM"
+      ],
+      "Wednesday": [
+        "8AM-8PM"
+      ],
+      "Thursday": [
+        "8AM-8PM"
+      ],
+      "Friday": [
+        "8AM-8PM"
+      ],
+      "Saturday": [
+        "8AM-8PM"
+      ],
+      "Sunday": [
+        "8AM-8PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "jims-air-conditioning-heating",
+    "name": "Jim's Air Conditioning & Heating",
+    "phone": "+1 409-443-6273",
+    "phoneRaw": "+14094436273",
+    "website": "http://www.jimsairandheat.com/",
+    "address": "8709 Robinson Rd, Hitchcock, TX 77563",
+    "city": "Hitchcock",
+    "citySlug": "hitchcock",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77563",
+    "rating": 4.9,
+    "reviews": 169,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning repair service",
+      "Air conditioning contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "If you need a reliable HVAC repair and cleaning service, then simply visit us now! Our skilled technicians specialize in providing efficient solutions.",
+    "email": "jim@jimsairandheat.com",
+    "lat": 29.3362724,
+    "lng": -95.033957,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-7PM"
+      ],
+      "Tuesday": [
+        "7AM-7PM"
+      ],
+      "Wednesday": [
+        "7AM-7PM"
+      ],
+      "Thursday": [
+        "7AM-7PM"
+      ],
+      "Friday": [
+        "7AM-7PM"
+      ],
+      "Saturday": [
+        "7AM-7PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "spears-ac-heating",
+    "name": "Spears AC & Heating",
+    "phone": "+1 832-420-2665",
+    "phoneRaw": "+18324202665",
+    "website": "https://www.spearsairconditioning.com/hvac-contractor-league-city-tx",
+    "address": "324 Grand Creek Dr, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.9,
+    "reviews": 77,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Air conditioning repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Spears AC & Heating provides expert heating services, including system repair, replacement, HVAC installation, and 24/7 emergency HVAC repair.",
+    "email": "spearsacandheating@gmail.com",
+    "lat": 29.5034651,
+    "lng": -95.1326607,
+    "booking": "https://www.spearsairconditioning.com/contact-us",
+    "hours": {
+      "Monday": [
+        "8AM-8PM"
+      ],
+      "Tuesday": [
+        "8AM-8PM"
+      ],
+      "Wednesday": [
+        "8AM-8PM"
+      ],
+      "Thursday": [
+        "8AM-8PM"
+      ],
+      "Friday": [
+        "8AM-8PM"
+      ],
+      "Saturday": [
+        "8AM-8PM"
+      ],
+      "Sunday": [
+        "8AM-8PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "sharpe-services",
+    "name": "Sharpe Services",
+    "phone": "+1 281-710-3713",
+    "phoneRaw": "+12817103713",
+    "website": "http://www.sharpesouthernservices.com/",
+    "address": "240 W Galveston St #3331, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.8,
+    "reviews": 102,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Sharpe Services: Your HVAC experts for residential AC service, repairs, sales and installation. Flex duct work and attic insulation. Stay comfortable year-round! Join our Comfort Club for priority service & savings. Cont",
+    "email": "some@gmail.com",
+    "lat": 29.5049161,
+    "lng": -95.0985271,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-5PM"
+      ],
+      "Tuesday": [
+        "8AM-5PM"
+      ],
+      "Wednesday": [
+        "8AM-5PM"
+      ],
+      "Thursday": [
+        "8AM-5PM"
+      ],
+      "Friday": [
+        "8AM-5PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "diamond-heating-cooling-service-repair",
+    "name": "Diamond Heating & Cooling Service Repair",
+    "phone": "+1 346-336-5303",
+    "phoneRaw": "+13463365303",
+    "website": "http://hvac-repair-guys.com/Dickinson",
+    "address": "1455 FM 646 Rd suite 211, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 5.0,
+    "reviews": 15,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Air conditioning repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.4713177,
+    "lng": -95.083344,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-7PM"
+      ],
+      "Tuesday": [
+        "8AM-7PM"
+      ],
+      "Wednesday": [
+        "8AM-7PM"
+      ],
+      "Thursday": [
+        "8AM-7PM"
+      ],
+      "Friday": [
+        "8AM-7PM"
+      ],
+      "Saturday": [
+        "8AM-7PM"
+      ],
+      "Sunday": [
+        "8AM-7PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "alexs-air-conditioning",
+    "name": "Alex's Air Conditioning",
+    "phone": "+1 409-935-2496",
+    "phoneRaw": "+14099352496",
+    "website": "https://www.alexsair.com/",
+    "address": "706 Bayou Rd, La Marque, TX 77568",
+    "city": "La Marque",
+    "citySlug": "la-marque",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77568",
+    "rating": 4.6,
+    "reviews": 18,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning repair service",
+      "Heating contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Whether it is industrial air conditioning, refrigeration, or heating needs, Alex's Air can offer you the best in sales and service.",
+    "email": "kalexander@alexsair.com",
+    "lat": 29.3733686,
+    "lng": -94.9724372,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7:30AM-4PM"
+      ],
+      "Tuesday": [
+        "7:30AM-4PM"
+      ],
+      "Wednesday": [
+        "7:30AM-4PM"
+      ],
+      "Thursday": [
+        "7:30AM-4PM"
+      ],
+      "Friday": [
+        "7:30AM-4PM"
+      ],
+      "Saturday": [
+        "8AM-5PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "thompson-hvac-services-llc",
+    "name": "Thompson HVAC Services, LLC",
+    "phone": "+1 832-350-6728",
+    "phoneRaw": "+18323506728",
+    "website": "http://www.thompsonhvachouston.com/",
+    "address": "24 Prairie Oaks, Santa Fe, TX 77510",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77510",
+    "rating": 4.9,
+    "reviews": 63,
+    "subtypes": [
+      "Air conditioning contractor"
+    ],
+    "primaryType": "Air conditioning contractor",
+    "description": "Houston AC repair, installation & maintenance, Houston HVAC experts! We also do heater repair & installation, air duct cleaning, residential & commercial!",
+    "email": "thompsonservicesl7@gmail.com",
+    "lat": 29.3934177,
+    "lng": -95.055577,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-7PM"
+      ],
+      "Tuesday": [
+        "7AM-7PM"
+      ],
+      "Wednesday": [
+        "7AM-7PM"
+      ],
+      "Thursday": [
+        "7AM-7PM"
+      ],
+      "Friday": [
+        "7AM-7PM"
+      ],
+      "Saturday": [
+        "7AM-5PM"
+      ],
+      "Sunday": [
+        "8AM-5PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "rightflow-hvac-repair",
+    "name": "RightFlow HVAC Repair",
+    "phone": "+1 346-423-1065",
+    "phoneRaw": "+13464231065",
+    "website": "",
+    "address": "606 Gulf Fwy, Texas City, TX 77591",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77591",
+    "rating": 0.0,
+    "reviews": 0,
+    "subtypes": [
+      "HVAC contractor",
+      "Heating contractor",
+      "Air conditioning repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.389138,
+    "lng": -95.0185645,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-7PM"
+      ],
+      "Tuesday": [
+        "8AM-7PM"
+      ],
+      "Wednesday": [
+        "8AM-7PM"
+      ],
+      "Thursday": [
+        "8AM-7PM"
+      ],
+      "Friday": [
+        "8AM-7PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "on-the-way-ac-plumbing-electric",
+    "name": "On The Way AC Plumbing & Electric",
+    "phone": "+1 409-310-1464",
+    "phoneRaw": "+14093101464",
+    "website": "https://www.onthewaypros.com/",
+    "address": "2513 FM 646 Rd, Santa Fe, TX 77510",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77510",
+    "rating": 4.9,
+    "reviews": 1654,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Electrician"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Looking for a trusted HVAC company in Santa Fe, TX? Call (409) 310-1464 for professional HVAC services, including A/C installation and repair.",
+    "email": "onthewaypros@yahoo.com",
+    "lat": 29.4062021,
+    "lng": -95.0917975,
+    "booking": "https://www.onthewaypros.com/contact/",
+    "hours": {
+      "Monday": [
+        "8AM-7PM"
+      ],
+      "Tuesday": [
+        "8AM-7PM"
+      ],
+      "Wednesday": [
+        "8AM-7PM"
+      ],
+      "Thursday": [
+        "8AM-7PM"
+      ],
+      "Friday": [
+        "8AM-7PM"
+      ],
+      "Saturday": [
+        "8AM-7PM"
+      ],
+      "Sunday": [
+        "8AM-5PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "gulf-coast-ac-heat-refrigeration",
+    "name": "gulf coast a/c, heat, refrigeration",
+    "phone": "+1 409-392-4535",
+    "phoneRaw": "+14093924535",
+    "website": "",
+    "address": "4111 Brown St, Bacliff, TX 77518",
+    "city": "Bacliff",
+    "citySlug": "bacliff",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77518",
+    "rating": 4.0,
+    "reviews": 1,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning repair service",
+      "Heating contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.5104764,
+    "lng": -94.9885554,
+    "booking": "",
+    "hours": null,
+    "open24": false
+  },
+  {
+    "slug": "mak-comfort",
+    "name": "MAK Comfort",
+    "phone": "+1 832-205-0280",
+    "phoneRaw": "+18322050280",
+    "website": "https://makcomfort.com/",
+    "address": "14514 Broken Arrow, Santa Fe, TX 77517",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77517",
+    "rating": 5.0,
+    "reviews": 216,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning repair service",
+      "Furnace repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Financing Options Nothing says convenience like financing options. Call MAK Comfort today, and schedule a new HVAC installation.",
+    "email": "makfamily@makcomfort.com",
+    "lat": 29.4032806,
+    "lng": -95.11700069999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "earth-power-ac-and-heat",
+    "name": "Earth Power AC and Heat",
+    "phone": "+1 281-355-0430",
+    "phoneRaw": "+12813550430",
+    "website": "http://earthpowerac.com/",
+    "address": "907 9th St STE D, San Leon, TX 77539",
+    "city": "San Leon",
+    "citySlug": "san-leon",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 2.7,
+    "reviews": 7,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning repair service",
+      "Air conditioning system supplier"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "We are experts in geothermal air conditioning for homes. To learn more about AC or geothermal cooling in Texas visit our site or call 281-355-0430.",
+    "email": "sales@earthpowerac.com",
+    "lat": 29.4827582,
+    "lng": -94.92256069999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8:30AM-5:30PM"
+      ],
+      "Tuesday": [
+        "8:30AM-5:30PM"
+      ],
+      "Wednesday": [
+        "8:30AM-5:30PM"
+      ],
+      "Thursday": [
+        "8:30AM-5:30PM"
+      ],
+      "Friday": [
+        "8:30AM-5:30AM"
+      ],
+      "Saturday": [
+        "10AM-4PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "victory-comfort-solutions",
+    "name": "Victory Comfort Solutions",
+    "phone": "+1 281-380-9624",
+    "phoneRaw": "+12813809624",
+    "website": "http://www.victorycomfortsolutions.com/",
+    "address": "806 Ste h, Anders Ln on, Kemah, TX 77565",
+    "city": "Kemah",
+    "citySlug": "kemah",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77565",
+    "rating": 5.0,
+    "reviews": 55,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning repair service",
+      "Furnace repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Improve your home's air quality with Victory Comfort Solutions! We offer air filtration, UV lights, humidifiers, & more from trusted brands in League City, TX.",
+    "email": "daniellejboutin@gmail.com",
+    "lat": 29.5293828,
+    "lng": -95.0274817,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "9AM-6PM"
+      ],
+      "Tuesday": [
+        "9AM-6PM"
+      ],
+      "Wednesday": [
+        "9AM-6PM"
+      ],
+      "Thursday": [
+        "9AM-6PM"
+      ],
+      "Friday": [
+        "9AM-6PM"
+      ],
+      "Saturday": [
+        "9AM-12PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "reece-hvac",
+    "name": "Reece HVAC",
+    "phone": "+1 281-557-6480",
+    "phoneRaw": "+12815576480",
+    "website": "https://www.reece.com/hvac",
+    "address": "305 E Walker St, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.5,
+    "reviews": 29,
+    "subtypes": [
+      "Heating equipment supplier",
+      "Air conditioning store",
+      "Equipment supplier"
+    ],
+    "primaryType": "Heating equipment supplier",
+    "description": "Reece Business Portal",
+    "email": "KSTOESER@AEROTEK.COM",
+    "lat": 29.5062097,
+    "lng": -95.0897633,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-4:30PM"
+      ],
+      "Tuesday": [
+        "7AM-4:30PM"
+      ],
+      "Wednesday": [
+        "7AM-4:30PM"
+      ],
+      "Thursday": [
+        "7AM-4:30PM"
+      ],
+      "Friday": [
+        "7AM-4:30PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "fast-solutions-heating-and-air",
+    "name": "Fast Solutions Heating and Air",
+    "phone": "+1 346-812-0277",
+    "phoneRaw": "+13468120277",
+    "website": "http://www.fastsolutionshvac.com/",
+    "address": "League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 5.0,
+    "reviews": 51,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "luisvillalta@fastsolutionshvac.com",
+    "lat": 29.5033526,
+    "lng": -95.0914493,
+    "booking": "https://book.housecallpro.com/book/Fast-Solutions-Heating-And-Air-Conditioning/c1abcf4189fb46ab80c120a572ee6127",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "ricky-crum-services",
+    "name": "Ricky Crum Services",
+    "phone": "+1 281-338-2143",
+    "phoneRaw": "+12813382143",
+    "website": "http://www.rickycrumservices.com/",
+    "address": "605 W League City Pkwy, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.8,
+    "reviews": 35,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Ricky Crum Services provides installation, maintenance, and repair to HVAC systems in League City, TX. Call us today for service.",
+    "email": "info@rickycrumservices.com",
+    "lat": 29.4910718,
+    "lng": -95.087946,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "8AM-5PM"
+      ],
+      "Wednesday": [
+        "9AM-5PM"
+      ],
+      "Thursday": [
+        "9AM-5PM"
+      ],
+      "Friday": [
+        "9AM-5PM"
+      ],
+      "Saturday": [
+        "9AM-5PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "cowboy-cooling-home-services",
+    "name": "Cowboy Cooling & Home Services",
+    "phone": "+1 281-678-8488",
+    "phoneRaw": "+12816788488",
+    "website": "http://www.cowboycoolingllc.com/",
+    "address": "13311 33rd St, Santa Fe, TX 77510",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77510",
+    "rating": 4.7,
+    "reviews": 84,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "In need of service on your air conditioner or heater? Contact Cowboy Cooling for your heating and cooling needs! We service La Marque, Galveston, TX & the surrounding areas!",
+    "email": "dispatch@cowboycoolingllc.com",
+    "lat": 29.3320217,
+    "lng": -95.0967628,
+    "booking": "https://book.housecallpro.com/book/Cowboy-Cooling--Home-Services/b998f49489d24f8ca3294d66781e738b",
+    "hours": {
+      "Monday": [
+        "7AM-7PM"
+      ],
+      "Tuesday": [
+        "7AM-7PM"
+      ],
+      "Wednesday": [
+        "7AM-7PM"
+      ],
+      "Thursday": [
+        "7AM-7PM"
+      ],
+      "Friday": [
+        "7AM-7PM"
+      ],
+      "Saturday": [
+        "7AM-7PM"
+      ],
+      "Sunday": [
+        "7AM-7PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "freedom-ac-heat",
+    "name": "Freedom AC & Heat",
+    "phone": "+1 281-316-3600",
+    "phoneRaw": "+12813163600",
+    "website": "https://freedomhvactx.com/",
+    "address": "1833 FM 646 Rd, Santa Fe, TX 77510",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77510",
+    "rating": 5.0,
+    "reviews": 11,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Furnace repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.4145897,
+    "lng": -95.091601,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "dickinson-heating-cooling-services",
+    "name": "Dickinson Heating & Cooling Services",
+    "phone": "+1 281-729-8770",
+    "phoneRaw": "+12817298770",
+    "website": "",
+    "address": "237 Farm to Market 517 Rd W, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 4.6,
+    "reviews": 11,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning system supplier",
+      "Heating contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.4461806,
+    "lng": -95.08342239999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7:30AM-10PM"
+      ],
+      "Tuesday": [
+        "7:30AM-10PM"
+      ],
+      "Wednesday": [
+        "7:30AM-10PM"
+      ],
+      "Thursday": [
+        "7:30AM-10PM"
+      ],
+      "Friday": [
+        "7:30AM-10PM"
+      ],
+      "Saturday": [
+        "7:30AM-10PM"
+      ],
+      "Sunday": [
+        "7:30AM-10PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "bosworth-cooling-and-heating",
+    "name": "Bosworth Cooling and Heating",
+    "phone": "+1 409-800-4136",
+    "phoneRaw": "+14098004136",
+    "website": "https://www.bosworthac.com/",
+    "address": "1000 FM 646 Rd, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 4.9,
+    "reviews": 181,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Air conditioning repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Looking for a ac contractor in the Galveston area? Visit this page for Bosworth Cooling and Heating's up-to-date contact information.",
+    "email": "mweintraub@bosworthac.com",
+    "lat": 29.4272268,
+    "lng": -95.0925354,
+    "booking": "https://www.bosworthac.com/",
+    "hours": {
+      "Monday": [
+        "8AM-5PM"
+      ],
+      "Tuesday": [
+        "8AM-5PM"
+      ],
+      "Wednesday": [
+        "8AM-5PM"
+      ],
+      "Thursday": [
+        "8AM-5PM"
+      ],
+      "Friday": [
+        "8AM-5PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "e-j-sons-air-conditioning-and-heat-llc",
+    "name": "E J & Son's Air Conditioning and Heat LLC",
+    "phone": "+1 409-925-6679",
+    "phoneRaw": "+14099256679",
+    "website": "http://www.ejsacandheat.com/",
+    "address": "4011 Farm to Market 646 Rd N, Santa Fe, TX 77510",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77510",
+    "rating": 4.5,
+    "reviews": 38,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning repair service",
+      "Furnace repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Contact EJ and Sons for any ac repairs, maintenance or service you may need. We are here for you and offer 24 hours a day service.",
+    "email": "ejsons@aol.com",
+    "lat": 29.383062,
+    "lng": -95.0913326,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-5PM"
+      ],
+      "Tuesday": [
+        "8AM-5PM"
+      ],
+      "Wednesday": [
+        "8AM-5PM"
+      ],
+      "Thursday": [
+        "8AM-5PM"
+      ],
+      "Friday": [
+        "8AM-5PM"
+      ],
+      "Saturday": [
+        "9AM-12PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "texas-local-air-llc",
+    "name": "Texas Local Air LLC",
+    "phone": "+1 346-747-4754",
+    "phoneRaw": "+13467474754",
+    "website": "https://www.texaslocalair.com/",
+    "address": "5319 Longshadow Dr, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 5.0,
+    "reviews": 3,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Professional heating and cooling services in Houston. Call (346) 747-4754 for installations, repairs, and maintenance you can trust.",
+    "email": "texaslocalair@gmail.com",
+    "lat": 29.45001,
+    "lng": -95.055471,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-8PM"
+      ],
+      "Tuesday": [
+        "7AM-8PM"
+      ],
+      "Wednesday": [
+        "7AM-8PM"
+      ],
+      "Thursday": [
+        "7AM-8PM"
+      ],
+      "Friday": [
+        "7AM-8PM"
+      ],
+      "Saturday": [
+        "7AM-8PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "jl-cook-sons",
+    "name": "J.L. Cook & Sons",
+    "phone": "+1 409-948-1181",
+    "phoneRaw": "+14099481181",
+    "website": "",
+    "address": "1509 20th Ave N, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 0.0,
+    "reviews": 0,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.4043163,
+    "lng": -94.9170931,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "r-c-services",
+    "name": "R C Services",
+    "phone": "+1 281-534-6556",
+    "phoneRaw": "+12815346556",
+    "website": "",
+    "address": "5214 Humble Camp Rd, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 4.3,
+    "reviews": 4,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Air conditioning repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.4531258,
+    "lng": -95.0334264,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-5PM"
+      ],
+      "Tuesday": [
+        "7AM-5PM"
+      ],
+      "Wednesday": [
+        "7AM-5PM"
+      ],
+      "Thursday": [
+        "7AM-5PM"
+      ],
+      "Friday": [
+        "7AM-5PM"
+      ],
+      "Saturday": [
+        "7AM-12PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "wrays-air-conditioning-mechanical-services",
+    "name": "Wray's Air Conditioning & Mechanical Services",
+    "phone": "+1 281-332-2417",
+    "phoneRaw": "+12813322417",
+    "website": "http://wraysac.com/",
+    "address": "2101 W Main St, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.4,
+    "reviews": 99,
+    "subtypes": [
+      "Air conditioning contractor",
+      "Air conditioning repair service",
+      "Furnace repair service"
+    ],
+    "primaryType": "Air conditioning contractor",
+    "description": "As a hvac contractor, this page gives our contact information, location map, company history, industry accreditations and introduces our team members. Serving League City,  TX",
+    "email": "dean@wraysac.com",
+    "lat": 29.5011432,
+    "lng": -95.119981,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-5PM"
+      ],
+      "Tuesday": [
+        "8AM-5PM"
+      ],
+      "Wednesday": [
+        "8AM-5PM"
+      ],
+      "Thursday": [
+        "8AM-5PM"
+      ],
+      "Friday": [
+        "8AM-5PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "absolute-pm-services",
+    "name": "Absolute P&M Services",
+    "phone": "+1 713-876-1778",
+    "phoneRaw": "+17138761778",
+    "website": "http://absoluteplumbingmechanical.com/",
+    "address": "11233 FM1764 suite f, Santa Fe, TX 77510",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77510",
+    "rating": 5.0,
+    "reviews": 16,
+    "subtypes": [
+      "HVAC contractor",
+      "Air conditioning contractor",
+      "Air conditioning repair service"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.3911861,
+    "lng": -95.06973029999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-7PM"
+      ],
+      "Tuesday": [
+        "7AM-7PM"
+      ],
+      "Wednesday": [
+        "7AM-7PM"
+      ],
+      "Thursday": [
+        "7AM-7PM"
+      ],
+      "Friday": [
+        "7AM-7PM"
+      ],
+      "Saturday": [
+        "7AM-7PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "p-p-air-conditioning",
+    "name": "P & P Air Conditioning",
+    "phone": "+1 281-660-1088",
+    "phoneRaw": "+12816601088",
+    "website": "http://pandpairconditioning.com/",
+    "address": "5741 FM 646 Rd A #385, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 5.0,
+    "reviews": 2,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Professional heating, ventilation, and air conditioning services including repair, maintenance, and new system installation. Call (833) 687-2815.",
+    "email": "pairconditioning1995@gmail.com",
+    "lat": 29.4981708,
+    "lng": -94.99698149999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-5PM"
+      ],
+      "Tuesday": [
+        "8AM-5PM"
+      ],
+      "Wednesday": [
+        "8AM-5PM"
+      ],
+      "Thursday": [
+        "8AM-5PM"
+      ],
+      "Friday": [
+        "8AM-5PM"
+      ],
+      "Saturday": [
+        "11AM-5PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "elite-ac-heat",
+    "name": "Elite AC & Heat",
+    "phone": "+1 281-481-9365",
+    "phoneRaw": "+12814819365",
+    "website": "",
+    "address": "1036 Gladstone Dr, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 3.5,
+    "reviews": 54,
+    "subtypes": [
+      "Air conditioning contractor"
+    ],
+    "primaryType": "Air conditioning contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.502324,
+    "lng": -95.10056619999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-6PM"
+      ],
+      "Tuesday": [
+        "7AM-6PM"
+      ],
+      "Wednesday": [
+        "7AM-6PM"
+      ],
+      "Thursday": [
+        "7AM-6PM"
+      ],
+      "Friday": [
+        "7AM-6PM"
+      ],
+      "Saturday": [
+        "7AM-12PM"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "mark-1-plumbing-inc",
+    "name": "Mark-1 Plumbing Inc",
+    "phone": "+1 409-935-4188",
+    "phoneRaw": "+14099354188",
+    "website": "",
+    "address": "1030 N Pine Rd, Texas City, TX 77591",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77591",
+    "rating": 5.0,
+    "reviews": 179,
+    "subtypes": [
+      "Plumber"
+    ],
+    "primaryType": "Plumber",
+    "description": "",
+    "email": "",
+    "lat": 29.3931351,
+    "lng": -94.9647396,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Closed"
+      ],
+      "Tuesday": [
+        "5-9PM"
+      ],
+      "Wednesday": [
+        "5-9PM"
+      ],
+      "Thursday": [
+        "5-9PM"
+      ],
+      "Friday": [
+        "5-9PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "dickinson-air-conditioning-repair",
+    "name": "Dickinson Air Conditioning Repair",
+    "phone": "+1 281-336-8625",
+    "phoneRaw": "+12813368625",
+    "website": "https://www.dickinsonairconditioningrepair.com/",
+    "address": "320 E Olive St, Dickinson, TX 77539",
+    "city": "Dickinson",
+    "citySlug": "dickinson",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77539",
+    "rating": 0.0,
+    "reviews": 0,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Dickinson Air Conditioning Repair has built a reputation in Dickinson, TX region for providing reliable, professional, and affordable AC services.",
+    "email": "info@dickinsonairconditioningrepair.com",
+    "lat": 29.4817744,
+    "lng": -95.0366579,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "bosworth-air-conditioning-inc",
+    "name": "Bosworth Air Conditioning Inc",
+    "phone": "+1 409-935-5100",
+    "phoneRaw": "+14099355100",
+    "website": "",
+    "address": "La Marque, TX 77568",
+    "city": "La Marque",
+    "citySlug": "la-marque",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77568",
+    "rating": 4.0,
+    "reviews": 2,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.3685674,
+    "lng": -94.9713134,
+    "booking": "",
+    "hours": null,
+    "open24": false
+  },
+  {
+    "slug": "texas-plumbing-and-backflow",
+    "name": "Texas Plumbing And Backflow",
+    "phone": "+1 409-655-5230",
+    "phoneRaw": "+14096555230",
+    "website": "http://texasplumbingandbackflow.com/",
+    "address": "2312 25th Ave N, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 4.7,
+    "reviews": 111,
+    "subtypes": [
+      "Plumber",
+      "Contractor",
+      "Drainage service"
+    ],
+    "primaryType": "Plumber",
+    "description": "Water heater service in Texas City, TX, 77590. We are Texas Plumbing & Backflow LLC. Call us at (409) 655-5230!",
+    "email": "texasplumbingandbackflow@gmail.com",
+    "lat": 29.4083381,
+    "lng": -94.92864229999999,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "c2c-technical-services",
+    "name": "C2C Technical Services",
+    "phone": "+1 832-905-1002",
+    "phoneRaw": "+18329051002",
+    "website": "https://c2ctechnicalservices.com/",
+    "address": "31B 25th St S, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 4.0,
+    "reviews": 15,
+    "subtypes": [
+      "Contractor",
+      "Electrical engineer",
+      "Instrumentation engineer"
+    ],
+    "primaryType": "Contractor",
+    "description": "C2C Technical Services is a leading EPC engineering and construction services company. with focus on safety, cost, quality and satisfaction.",
+    "email": "info@c2ctechnicalservices.com",
+    "lat": 29.3831356,
+    "lng": -94.930121,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-5PM"
+      ],
+      "Tuesday": [
+        "8AM-5PM"
+      ],
+      "Wednesday": [
+        "8AM-5PM"
+      ],
+      "Thursday": [
+        "8AM-5PM"
+      ],
+      "Friday": [
+        "8AM-5PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "pall-heating-cooling-duct-cleaning-air",
+    "name": "Pall Heating, Cooling, Duct Cleaning & Air",
+    "phone": "+1 346-298-3963",
+    "phoneRaw": "+13462983963",
+    "website": "https://sites.google.com/view/pallheatingcoolingductcleaning/home",
+    "address": "2451 Gulf Fwy S, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 4.3,
+    "reviews": 32,
+    "subtypes": [
+      "Air conditioning repair service",
+      "Air duct cleaning service"
+    ],
+    "primaryType": "Air conditioning repair service",
+    "description": "LAMP is an independent homeschool program supporting families with seated, virtual, sponsorship, field trips and dual\u2011enrollment programs.",
+    "email": "Cfitzg6505@aol.Com",
+    "lat": 29.4745136,
+    "lng": -95.0979866,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "8AM-6PM"
+      ],
+      "Tuesday": [
+        "8AM-6PM"
+      ],
+      "Wednesday": [
+        "8AM-6PM"
+      ],
+      "Thursday": [
+        "8AM-6PM"
+      ],
+      "Friday": [
+        "8AM-6PM"
+      ],
+      "Saturday": [
+        "9AM-5PM"
+      ],
+      "Sunday": [
+        "9AM-5PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "tri-city-ac-heat",
+    "name": "Tri City AC & Heat",
+    "phone": "+1 713-740-9500",
+    "phoneRaw": "+17137409500",
+    "website": "https://www.tricityac.com/",
+    "address": "131 Pasadena Fwy, Pasadena, TX 77506",
+    "city": "Pasadena",
+    "citySlug": "pasadena",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77506",
+    "rating": 5.0,
+    "reviews": 171,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "Reach out for HVAC services & support. Learn more! Pasadena, TX.",
+    "email": "jluzzi@tricityac.com",
+    "lat": 29.7115303,
+    "lng": -95.2107772,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "9:30AM-5:30PM"
+      ],
+      "Tuesday": [
+        "9:30AM-5:30PM"
+      ],
+      "Wednesday": [
+        "9:30AM-5:30PM"
+      ],
+      "Thursday": [
+        "9:30AM-5:30PM"
+      ],
+      "Friday": [
+        "9:30AM-5:30PM"
+      ],
+      "Saturday": [
+        "Closed"
+      ],
+      "Sunday": [
+        "Closed"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "blown-insulation-texas",
+    "name": "Blown Insulation Texas",
+    "phone": "+1 832-852-8921",
+    "phoneRaw": "+18328528921",
+    "website": "https://www.radiantatticinsulationsolution.com/",
+    "address": "3333 FM1765, Texas City, TX 77590",
+    "city": "Texas City",
+    "citySlug": "texas-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77590",
+    "rating": 4.9,
+    "reviews": 36,
+    "subtypes": [
+      "Insulation contractor"
+    ],
+    "primaryType": "Insulation contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.3796148,
+    "lng": -94.9464812,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-7PM"
+      ],
+      "Tuesday": [
+        "7AM-7PM"
+      ],
+      "Wednesday": [
+        "7AM-7PM"
+      ],
+      "Thursday": [
+        "7AM-7PM"
+      ],
+      "Friday": [
+        "7AM-7PM"
+      ],
+      "Saturday": [
+        "7AM-7PM"
+      ],
+      "Sunday": [
+        "7AM-7PM"
+      ]
+    },
+    "open24": false
+  },
+  {
+    "slug": "airvantage-cooling-and-heating",
+    "name": "Airvantage Cooling and Heating",
+    "phone": "+1 409-925-6171",
+    "phoneRaw": "+14099256171",
+    "website": "",
+    "address": "4224 Avenue L, Santa Fe, TX 77510",
+    "city": "Santa Fe",
+    "citySlug": "santa-fe",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77510",
+    "rating": 5.0,
+    "reviews": 1,
+    "subtypes": [
+      "Heating contractor"
+    ],
+    "primaryType": "Heating contractor",
+    "description": "",
+    "email": "",
+    "lat": 29.3798723,
+    "lng": -95.0857843,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "Open 24 hours"
+      ],
+      "Tuesday": [
+        "Open 24 hours"
+      ],
+      "Wednesday": [
+        "Open 24 hours"
+      ],
+      "Thursday": [
+        "Open 24 hours"
+      ],
+      "Friday": [
+        "Open 24 hours"
+      ],
+      "Saturday": [
+        "Open 24 hours"
+      ],
+      "Sunday": [
+        "Open 24 hours"
+      ]
+    },
+    "open24": true
+  },
+  {
+    "slug": "league-city-hvac-duct-services-co",
+    "name": "League City HVAC & Duct Services Co.",
+    "phone": "+1 832-478-8512",
+    "phoneRaw": "+18324788512",
+    "website": "http://cooltechhvacservices.com/",
+    "address": "2600 South Shore Blvd suite 800, League City, TX 77573",
+    "city": "League City",
+    "citySlug": "league-city",
+    "state": "Texas",
+    "stateCode": "TX",
+    "stateSlug": "texas",
+    "postalCode": "77573",
+    "rating": 0.0,
+    "reviews": 0,
+    "subtypes": [
+      "HVAC contractor"
+    ],
+    "primaryType": "HVAC contractor",
+    "description": "",
+    "email": "info@cooltechhvacservices.com",
+    "lat": 29.5433635,
+    "lng": -95.063513,
+    "booking": "",
+    "hours": {
+      "Monday": [
+        "7AM-8PM"
+      ],
+      "Tuesday": [
+        "7AM-8PM"
+      ],
+      "Wednesday": [
+        "7AM-8PM"
+      ],
+      "Thursday": [
+        "7AM-8PM"
+      ],
+      "Friday": [
+        "7AM-8PM"
+      ],
+      "Saturday": [
+        "7AM-8PM"
+      ],
+      "Sunday": [
+        "7AM-8PM"
+      ]
+    },
+    "open24": false
+  }
+]

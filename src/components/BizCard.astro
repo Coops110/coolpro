@@ -1,0 +1,36 @@
+---
+import Stars from './Stars.astro';
+import { hoursSummary } from '../lib/data.js';
+
+const { biz } = Astro.props;
+const url = `/hvac/${biz.stateSlug}/${biz.citySlug}/${biz.slug}/`;
+const hrs = hoursSummary(biz);
+const topRated = biz.reviews >= 300 && biz.rating >= 4.7;
+---
+<article class="biz-card">
+  <div class="biz-card-head">
+    <div>
+      <h3 class="biz-name"><a href={url}>{biz.name}</a></h3>
+      <div class="biz-city">📍 {biz.city}, {biz.stateCode} {biz.postalCode}</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:.35rem;align-items:flex-end;flex-shrink:0;">
+      {topRated && <span class="badge badge-top">★ Top Rated</span>}
+      {biz.open24 && <span class="badge badge-24">24/7</span>}
+    </div>
+  </div>
+
+  <Stars rating={biz.rating} reviews={biz.reviews} />
+
+  <div class="biz-tags">
+    {biz.subtypes.slice(0, 3).map((t) => <span class="biz-tag">{t}</span>)}
+  </div>
+
+  {biz.description && <p class="biz-desc">{biz.description}</p>}
+
+  {hrs && <div style="font-size:.83rem;color:var(--muted);">🕐 {hrs}</div>}
+
+  <div class="biz-foot">
+    <a href={`tel:${biz.phoneRaw}`} class="btn btn-ember">📞 Call</a>
+    <a href={url} class="btn btn-ghost">View Profile</a>
+  </div>
+</article>

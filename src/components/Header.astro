@@ -1,0 +1,23 @@
+---
+import { SITE } from '../lib/site.js';
+---
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="brand" aria-label={`${SITE.name} home`}>
+      <span class="brand-mark">C</span>
+      Cool<em>Pro</em>
+    </a>
+    <nav class="nav-links" id="nav">
+      <a href="/hvac/">Find a Pro</a>
+      <a href="/guides/">Cost Guides</a>
+      <a href="/guides/hiring-an-hvac-contractor/">How to Hire</a>
+      <a href="/hvac/" class="nav-cta">Search Directory</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" id="navToggle">☰</button>
+  </div>
+</header>
+<script>
+  const t = document.getElementById('navToggle');
+  const n = document.getElementById('nav');
+  t?.addEventListener('click', () => n?.classList.toggle('open'));
+</script>

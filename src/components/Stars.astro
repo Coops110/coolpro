@@ -1,0 +1,18 @@
+---
+import { formatReviews } from '../lib/data.js';
+const { rating = 0, reviews = 0, showCount = true } = Astro.props;
+const full = Math.round(rating);
+---
+{rating > 0 ? (
+  <span style="display:inline-flex;align-items:center;gap:.5rem;">
+    <span class="stars" aria-label={`${rating} out of 5`}>
+      {[1, 2, 3, 4, 5].map((i) => (
+        <span class={`star ${i <= full ? 'on' : ''}`}>★</span>
+      ))}
+    </span>
+    <span class="rating-val">{rating.toFixed(1)}</span>
+    {showCount && <span class="rating-count">({formatReviews(reviews)})</span>}
+  </span>
+) : (
+  <span class="rating-count">New listing — no reviews yet</span>
+)}
