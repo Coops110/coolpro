@@ -90,6 +90,45 @@ Each guide lists a `cluster` array — the supporting blog posts to write. Examp
 
 **Rule:** every cluster post links *up* to its pillar; the pillar links *down* to a few clusters. That's how you build topical authority and rank the pillar. Write these as new guide entries (or a `blog/` collection) over time.
 
+### Bringing in articles from Harbor (or any outside source)
+
+Every guide is just an object in `src/lib/guides.js` — the page template
+(`src/pages/guides/[slug].astro`) renders whatever fields are present, so a
+new article never needs a code change, only a new data object. Supported
+content blocks (all optional, mix and match per article):
+
+| Field | Renders as |
+|---|---|
+| `quickAnswer` | Teal "quick answer" box — snippet-bait, above the fold |
+| `heroImage` | Full-width infographic/photo under the H1 (`{src, alt, caption}`) |
+| `statCards` | A comparison-card dashboard with progress bars (`{intro, cards:[{title, rows, barPercent, barColor, note}]}`) |
+| `costTable` | Simple 2-column price table |
+| `dataTable` | Multi-column table with custom headers (`{caption, headers, rows}`) |
+| `sections` | Prose — `h2` + `body` (paragraphs) and/or `list` (bullets). Items may contain inline HTML like `<a href="/guides/...">` or `<strong>` — the template renders them as real links/formatting, not escaped text |
+| `calloutBox` | Amber "expert tip" callout, visually distinct from the quick-answer box |
+| `formula` | A decision-formula box, e.g. repair-vs-replace math — always include a worked `example` so the math is demonstrably correct, not just asserted |
+| `faqs` | FAQ accordion + FAQPage schema (schema text is auto-stripped of HTML; links still work in the visible page) |
+| `related` | Cross-links to other guides — **update the other guides' `related` arrays too**, so linking goes both ways |
+
+When pasting in a Harbor (or other AI tool) article, strip its own
+`<style>`/inline CSS entirely and re-express the content using these
+fields — that's what keeps every article visually identical to the rest
+of the site instead of shipping a one-off design. Also sanity-check any
+formula, statistic, or claim the source generated — verify the math
+actually works with a real example before publishing, the same way we
+caught and fixed a broken repair-vs-replace formula from an early
+Harbor draft.
+
+Internal links inside `body`/`list`/`faqs` should be **relative** (e.g.
+`/hvac/texas/league-city/`, `/guides/ac-repair-cost/`) so they work in
+dev, preview, and production without edits — and worth a quick check
+against `src/data/cities.json` / the `guides` array that the slugs you're
+linking to actually exist.
+
+For a hero infographic, keep it in your brand palette (navy `#17233A`,
+ember `#E4572E`, teal `#0E7C86`, warm paper `#FBF9F4`) and save it under
+`public/images/guides/`.
+
 ---
 
 ## 5. Site architecture / URLs

@@ -231,6 +231,38 @@ img { max-width: 100%; display: block; }
 .faq-item { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem 1.4rem; margin-bottom: .8rem; background: var(--card); }
 .faq-item h3 { font-family: 'Archivo', sans-serif; font-size: 1.02rem; font-weight: 700; color: var(--ink); margin: 0 0 .5rem; }
 .faq-item p { margin: 0; font-size: .95rem; }
+.faq-item p a { color: var(--teal); }
+
+/* ── HERO / INFOGRAPHIC IMAGE (pillar pages) ────────────────── */
+.hero-image-wrap { margin: 1.5rem 0 2rem; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); border: 1px solid var(--line); }
+.hero-image-wrap img { width: 100%; height: auto; display: block; }
+.hero-image-caption { font-size: .8rem; color: var(--muted); text-align: center; margin-top: .6rem; }
+
+/* ── STAT DASHBOARD (component comparisons, e.g. lifespan/cost cards) ── */
+.stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2rem; }
+.stat-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; transition: box-shadow .18s, transform .18s; }
+.stat-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+.stat-card-title { font-family: 'Fraunces', serif; font-size: 1.1rem; font-weight: 600; color: var(--ink); margin-bottom: .85rem; }
+.stat-row { display: flex; justify-content: space-between; align-items: baseline; padding: .4rem 0; border-bottom: 1px dashed var(--line); font-size: .9rem; }
+.stat-row:last-of-type { border-bottom: none; }
+.stat-label { color: var(--muted); font-weight: 500; }
+.stat-value { font-weight: 700; color: var(--ink); font-family: 'Archivo', sans-serif; }
+.stat-bar-track { height: 8px; background: var(--paper); border-radius: 999px; margin-top: .85rem; overflow: hidden; border: 1px solid var(--line); }
+.stat-bar-fill { height: 100%; border-radius: 999px; }
+.stat-note { font-size: .78rem; color: var(--muted); margin-top: .85rem; line-height: 1.5; }
+
+/* ── EXPERT-TIP CALLOUT (distinct from the teal quick-answer box) ───── */
+.pro-tip { background: rgba(232,163,23,.08); border: 1px solid rgba(232,163,23,.35); border-left: 4px solid var(--gold); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin: 1.75rem 0; }
+.pro-tip .pro-tip-label { color: #9A6A0A; font-weight: 700; font-family: 'Archivo', sans-serif; font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; display: block; margin-bottom: .4rem; }
+.pro-tip p { margin: 0; color: var(--ink-soft); }
+
+/* ── DECISION FORMULA BOX ────────────────────────────────────── */
+.formula-box { background: var(--paper); border: 1.5px dashed var(--line); border-radius: var(--radius); padding: 1.75rem; text-align: center; margin: 2rem 0; }
+.formula-box .formula-label { font-family: 'Archivo', sans-serif; font-weight: 700; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.formula-text { font-family: 'Fraunces', serif; font-size: 1.35rem; font-weight: 600; color: var(--ink); margin: .6rem 0; }
+.formula-result { font-size: 1rem; color: var(--ink-soft); }
+.formula-result strong { color: var(--ember-dark); }
+.formula-example { font-size: .85rem; color: var(--muted); margin-top: .9rem; padding-top: .9rem; border-top: 1px solid var(--line); }
 
 /* ── UTILITIES ───────────────────────────────────────────── */
 .text-center { text-align: center; }

@@ -78,7 +78,7 @@ export const guides = [
       'What SEER2 rating should I buy?',
       'HVAC financing & rebates by state',
     ],
-    related: ['ac-repair-cost', 'furnace-replacement-cost', 'hiring-an-hvac-contractor'],
+    related: ['ac-repair-cost', 'furnace-replacement-cost', 'hiring-an-hvac-contractor', 'hvac-component-lifespan'],
   },
 
   {
@@ -136,7 +136,7 @@ export const guides = [
       'AC capacitor replacement: signs & cost',
       'How much refrigerant recharge costs',
     ],
-    related: ['hvac-replacement-cost', 'furnace-replacement-cost'],
+    related: ['hvac-replacement-cost', 'furnace-replacement-cost', 'hvac-component-lifespan'],
   },
 
   {
@@ -186,7 +186,7 @@ export const guides = [
       'What AFUE rating do I need?',
       'Furnace not igniting: causes & fixes',
     ],
-    related: ['hvac-replacement-cost', 'ac-repair-cost'],
+    related: ['hvac-replacement-cost', 'ac-repair-cost', 'hvac-component-lifespan'],
   },
 
   {
@@ -242,7 +242,150 @@ export const guides = [
       'Questions to ask before an HVAC install',
       'HVAC maintenance plans: worth it?',
     ],
-    related: ['hvac-replacement-cost', 'ac-repair-cost', 'furnace-replacement-cost'],
+    related: ['hvac-replacement-cost', 'ac-repair-cost', 'furnace-replacement-cost', 'hvac-component-lifespan'],
+  },
+  {
+    slug: 'hvac-component-lifespan',
+    pillar: true,
+    pillarLabel: 'Visual Guide',
+    title: 'HVAC Component Lifespans & Replacement Costs (2026)',
+    h1: 'How Long Does Each HVAC Component Last? 2026 Lifespan & Cost Guide',
+    description:
+      'How long your AC, furnace, heat pump, boiler and ductwork actually last — and what each costs to replace in 2026, including the A2L refrigerant shift driving prices up.',
+    keyword: 'hvac component lifespan',
+    datePublished: '2026-07-14',
+    dateModified: '2026-07-14',
+    readTime: 10,
+    heroImage: {
+      src: '/images/guides/hvac-component-lifespan-cost-infographic.png',
+      alt: 'Infographic comparing HVAC component lifespans and 2026 replacement costs for central AC, heat pumps, gas furnaces, boilers, mini-splits and ductwork',
+      caption: 'National averages for lifespan and installed replacement cost, 2026.',
+    },
+    quickAnswer:
+      'Central air conditioners last 12–18 years, heat pumps 10–16 years, gas furnaces 15–25 years, and boilers 20–30 years. 2026 replacement costs run from about $3,000 for ductwork up to $16,000+ for a heat pump system, driven partly by the ongoing shift to A2L refrigerants raising equipment costs 15–30% over the last three years.',
+    statCards: {
+      intro: 'Compare the expected service window of major systems against current national average installation costs.',
+      cards: [
+        {
+          title: 'Central air conditioner',
+          rows: [['Avg. lifespan', '12 – 18 years'], ['2026 replacement', '$6,000 – $13,000+']],
+          barPercent: 60,
+          barColor: '--ember',
+          note: 'Longevity is highly sensitive to annual maintenance and coastal salt-air exposure.',
+        },
+        {
+          title: 'Heat pump system',
+          rows: [['Avg. lifespan', '10 – 16 years'], ['2026 replacement', '$7,000 – $16,000+']],
+          barPercent: 53,
+          barColor: '--teal',
+          note: 'Year-round use (heating and cooling) wears components faster than AC-only systems.',
+        },
+        {
+          title: 'Gas furnace',
+          rows: [['Avg. lifespan', '15 – 25 years'], ['2026 replacement', '$4,500 – $9,500']],
+          barPercent: 83,
+          barColor: '--gold',
+          note: 'Simpler mechanical parts let furnaces often outlast cooling-specific components.',
+        },
+      ],
+    },
+    sections: [
+      {
+        h2: 'Why HVAC economics changed in 2026',
+        body: [
+          'If you have not shopped for a new HVAC system since 2020, you are entering a different market. Two factors have shifted the useful service window and replacement costs for U.S. homeowners.',
+        ],
+      },
+      {
+        h2: 'The A2L refrigerant transition',
+        body: [
+          'The EPA\'s phase-down of R-410A refrigerant has reached its most consequential stage. New systems must now use A2L refrigerants such as R-454B or R-32, which are more environmentally friendly but run at different pressures and safety standards than older equipment.',
+        ],
+        list: [
+          '<strong>Compatibility:</strong> you cannot simply recharge an old system with a new refrigerant type — if your outdoor unit fails, the indoor evaporator coil often needs replacing too, for compatibility.',
+          '<strong>Cost impact:</strong> redesigning equipment for A2L sensors and safety mitigations has pushed equipment costs up 15–30% over the last three years.',
+        ],
+      },
+      {
+        h2: 'The "climate tax" on longevity',
+        body: [
+          'National lifespan averages are often optimistic. Data from our directory of <a href="/hvac/texas/">HVAC contractors in Texas</a> and other high-heat regions shows systems in demand markets like Houston, Phoenix or Miami often reach terminal failure 3–5 years earlier than the national average, due to compressor fatigue from near-constant summer cycling.',
+        ],
+      },
+      {
+        h2: 'Additional decision factors',
+        list: [
+          '<strong>The "three strikes" rule:</strong> three or more major repairs (capacitor, blower motor, refrigerant leak) in three years means the system is in a repair spiral.',
+          '<strong>The 50% rule:</strong> if a single repair costs more than half the price of a new, warrantied system, replacement is the logical choice.',
+          '<strong>Efficiency gains:</strong> moving from an old 10 SEER unit to a 2026-standard 17 SEER2 system can cut monthly energy bills 30–50%, often paying back the cost gap within five years.',
+        ],
+      },
+      {
+        h2: 'How we source these 2026 estimates',
+        body: [
+          'AirProHQ draws on three sources to keep this guide current: anonymized data from our <a href="/hvac/">network of verified HVAC contractors</a> across the U.S.; wholesale equipment price tracking from major manufacturers as they roll out A2L-compliant product lines; and regional labor-rate surveys, since replacing a unit in a market like <a href="/hvac/texas/league-city/">League City, TX</a> involves different overhead than a rural market.',
+        ],
+      },
+      {
+        h2: 'Regional lifespan adjusters',
+        body: [
+          'Climate is the biggest single factor in how long a system actually lasts. Use these adjustments against the national averages above:',
+        ],
+        list: [
+          '<strong>Coastal areas</strong> (within 5 miles of the ocean): subtract roughly 25% from expected lifespan — salt air accelerates coil corrosion. Relevant for <a href="/hvac/texas/galveston/">Galveston</a> and similar coastal markets.',
+          '<strong>Desert / high-heat zones:</strong> subtract roughly 15% due to high-cycle fatigue during 100°F+ summers.',
+          '<strong>Temperate climates:</strong> add 10–15% if the system runs only 3–4 months a year.',
+        ],
+      },
+    ],
+    calloutBox: {
+      label: 'Expert tip',
+      text: '2026 is projected to be a record year for HVAC replacements — roughly 3.5 million units — as systems installed during the 2005–2007 housing boom reach the end of their typical 20-year service life.',
+    },
+    dataTable: {
+      caption: 'Full component lifecycle comparison — 2026 installed cost',
+      headers: ['Component', 'Expected lifespan', 'Replacement cost (installed)'],
+      rows: [
+        ['Central AC unit', '12 – 18 years', '$6,000 – $13,000+'],
+        ['Heat pump (electric)', '10 – 16 years', '$7,000 – $16,000+'],
+        ['Gas furnace', '15 – 25 years', '$4,500 – $9,500'],
+        ['Boiler system', '20 – 30 years', '$6,500 – $12,000'],
+        ['Ductless mini-split (multi-zone)', '10 – 18 years', '$4,000 – $10,000'],
+        ['Ductwork replacement', '20 – 25 years', '$3,000 – $7,000'],
+        ['Smart thermostat', '8 – 12 years', '$250 – $600'],
+      ],
+    },
+    formula: {
+      label: 'The repair-vs-replace formula',
+      formula: '(Age of unit in years) × (Repair quote)',
+      resultText: 'If the result is <strong>over $7,000</strong>, replacement is typically the better value — the older the system, the less a given repair bill is worth spending.',
+      example: 'Worked example: a 12-year-old AC needing an $800 repair scores 12 × $800 = $9,600 — over the threshold, so replacement wins. The same $800 repair on a 4-year-old unit scores just $3,200 — well worth fixing.',
+    },
+    faqs: [
+      {
+        q: 'Why is HVAC replacement so much more expensive in 2026?',
+        a: 'The A2L refrigerant transition required a redesign of system components, and a persistent shortage of skilled technicians has pushed labor rates up roughly 20% since 2023.',
+      },
+      {
+        q: 'Can I still get R-410A refrigerant for my 10-year-old system?',
+        a: 'Yes, but it is getting expensive as the EPA phases down supply — a simple recharge can now cost $800–$1,500, which makes standard <a href="/guides/ac-repair-cost/">AC repair costs</a> much harder to justify on an aging system.',
+      },
+      {
+        q: 'Is it worth replacing my furnace when I replace my AC?',
+        a: 'Usually, yes. A matched system ensures both units are optimized for the same refrigerant and SEER2 efficiency standard, and typically saves $1,500–$2,500 in labor versus doing them separately.',
+      },
+      {
+        q: 'How do I know if my contractor is giving me a fair 2026 price?',
+        a: 'Check independent ratings and get multiple quotes. Our <a href="/guides/hiring-an-hvac-contractor/">guide to hiring an HVAC contractor</a> covers the exact questions to ask and how to verify you are getting a current-market price.',
+      },
+    ],
+    cluster: [
+      'How A2L refrigerants changed HVAC pricing',
+      'HVAC lifespan by climate zone',
+      'Signs your AC compressor is failing',
+      '10 SEER vs 17 SEER2: real energy bill comparison',
+    ],
+    related: ['hvac-replacement-cost', 'ac-repair-cost', 'furnace-replacement-cost', 'hiring-an-hvac-contractor'],
   },
 ];
 

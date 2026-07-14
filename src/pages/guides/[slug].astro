@@ -45,18 +45,51 @@ const related = (g.related || []).map(getGuide).filter(Boolean);
     <Breadcrumbs items={crumbs} />
 
     <article style="margin-top:1rem;">
-      <span class="eyebrow">Cost Guide · Updated {new Date(g.dateModified).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}</span>
+      <span class="eyebrow">{g.pillarLabel || 'Cost Guide'} · Updated {new Date(g.dateModified).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}</span>
       <h1 style="font-size:clamp(2rem,4.5vw,2.8rem);margin:1rem 0;">{g.h1}</h1>
 
+      <!-- Optional hero infographic -->
+      {g.heroImage && (
+        <div class="hero-image-wrap">
+          <img src={g.heroImage.src} alt={g.heroImage.alt} width="1200" height="900" loading="eager" />
+        </div>
+      )}
+      {g.heroImage?.caption && <p class="hero-image-caption">{g.heroImage.caption}</p>}
+
       <!-- Quick answer (featured-snippet target + above-fold ad context) -->
-      <div class="answer-box">
-        <span class="eyebrow">Quick answer</span>
-        <p>{g.quickAnswer}</p>
-      </div>
+      {g.quickAnswer && (
+        <div class="answer-box">
+          <span class="eyebrow">Quick answer</span>
+          <p>{g.quickAnswer}</p>
+        </div>
+      )}
 
       <AdSlot label="Advertisement" style="max-width:728px;" />
 
-      <!-- Cost table -->
+      <!-- Stat dashboard (component comparison cards with bars) -->
+      {g.statCards && (
+        <>
+          {g.statCards.intro && <p class="prose" style="margin-bottom:1rem;">{g.statCards.intro}</p>}
+          <div class="stat-grid">
+            {g.statCards.cards.map((c) => (
+              <div class="stat-card">
+                <div class="stat-card-title">{c.title}</div>
+                {c.rows.map((r) => (
+                  <div class="stat-row"><span class="stat-label">{r[0]}</span><span class="stat-value">{r[1]}</span></div>
+                ))}
+                {typeof c.barPercent === 'number' && (
+                  <div class="stat-bar-track">
+                    <div class="stat-bar-fill" style={`width:${c.barPercent}%;background:var(${c.barColor || '--ember'});`}></div>
+                  </div>
+                )}
+                {c.note && <p class="stat-note">{c.note}</p>}
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+
+      <!-- Cost table (2-column) or dataTable (multi-column) -->
       {g.costTable && (
         <table class="cost-table">
           <caption>{g.costTable.caption}</caption>
@@ -70,16 +103,62 @@ const related = (g.related || []).map(getGuide).filter(Boolean);
           </tbody>
         </table>
       )}
+      {g.dataTable && (
+        <table class="cost-table">
+          <caption>{g.dataTable.caption}</caption>
+          <thead>
+            <tr>
+              {g.dataTable.headers.map((h, i) => (
+                <th style={i === g.dataTable.headers.length - 1 ? 'text-align:right;' : ''}>{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {g.dataTable.rows.map((r) => (
+              <tr>
+                {r.map((cell, i) => (
+                  i === r.length - 1
+                    ? <td set:html={cell} />
+                    : <td>{cell}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      )}
 
-      <!-- Body sections -->
+      <!-- Body sections — body/list items may contain inline HTML (links) -->
       <div class="prose">
         {g.sections.map((s) => (
           <>
             <h2>{s.h2}</h2>
-            {s.body.map((p) => <p>{p}</p>)}
+            {s.body && s.body.map((p) => <p set:html={p} />)}
+            {s.list && (
+              <ul>
+                {s.list.map((li) => <li set:html={li} />)}
+              </ul>
+            )}
           </>
         ))}
       </div>
+
+      <!-- Expert-tip callout -->
+      {g.calloutBox && (
+        <div class="pro-tip">
+          <span class="pro-tip-label">{g.calloutBox.label || 'Expert tip'}</span>
+          <p set:html={g.calloutBox.text} />
+        </div>
+      )}
+
+      <!-- Decision formula box -->
+      {g.formula && (
+        <div class="formula-box">
+          <span class="formula-label">{g.formula.label || 'The decision formula'}</span>
+          <div class="formula-text">{g.formula.formula}</div>
+          <p class="formula-result" set:html={g.formula.resultText} />
+          {g.formula.example && <p class="formula-example">{g.formula.example}</p>}
+        </div>
+      )}
 
       <AdSlot label="Advertisement" style="max-width:728px;" />
 
@@ -88,7 +167,7 @@ const related = (g.related || []).map(getGuide).filter(Boolean);
       {g.faqs.map((f) => (
         <div class="faq-item">
           <h3>{f.q}</h3>
-          <p>{f.a}</p>
+          <p set:html={f.a} />
         </div>
       ))}
 

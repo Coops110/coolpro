@@ -110,16 +110,22 @@ export function itemListSchema(businesses, cityUrlFn) {
   };
 }
 
+// Strips tags for schema.org text fields — FAQ answers may contain live
+// links for display, but structured data should be plain text.
+function stripHtml(str) {
+  return String(str).replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
+}
+
 // ── FAQPage (pillar guides + city pages) ───────────────────
 export function faqSchema(faqs) {
-  // faqs: [{ q, a }]
+  // faqs: [{ q, a }] — a may contain inline HTML (links); stripped for schema
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: faqs.map((f) => ({
       '@type': 'Question',
-      name: f.q,
-      acceptedAnswer: { '@type': 'Answer', text: f.a },
+      name: stripHtml(f.q),
+      acceptedAnswer: { '@type': 'Answer', text: stripHtml(f.a) },
     })),
   };
 }
