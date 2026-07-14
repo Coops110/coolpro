@@ -598,6 +598,245 @@ export const guides = [
     ],
     related: ['hvac-component-lifespan', 'hvac-tax-credits-a2l-refrigerant-guide', 'hvac-replacement-cost', 'ac-repair-cost'],
   },
+  {
+    slug: 'seer2-efficiency-comparison-2026',
+    pillar: true,
+    pillarLabel: '2026 Efficiency Report',
+    title: 'SEER2 Efficiency & Energy Savings Comparison (2026 Guide)',
+    h1: '2026 SEER2 Efficiency & Energy Savings Comparison',
+    description:
+      'Compare 2026 SEER2 efficiency tiers, regional DOE minimums, the A2L refrigerant transition and projected annual energy savings — with a focus on what pays back fastest in hot climates like Texas.',
+    keyword: 'seer2 efficiency comparison',
+    datePublished: '2026-07-14',
+    dateModified: '2026-07-14',
+    readTime: 8,
+    quickAnswer:
+      'SEER2 is the current federal efficiency standard, and its numbers run about 4.5%–5% lower than the old SEER scale because the test now mimics real ductwork pressure — the units are not less efficient, the yardstick just got tougher. The 2026 federal minimum is 13.4 SEER2 in the North and 14.3 SEER2 in the South (including Texas). Moving from a code-minimum unit to 16.0 SEER2+ can cut cooling costs 12%–30% and unlock federal tax credits; in hot climates the payback is fastest.',
+    dataTable: {
+      caption: '2026 SEER2 efficiency tiers vs. legacy SEER and estimated annual savings',
+      headers: ['Efficiency tier', 'SEER2 rating', 'Old SEER approx.', 'Est. annual savings*', 'Primary benefit'],
+      rows: [
+        ['Baseline (North min)', '13.4 SEER2', '14.0 SEER', 'Reference', 'Lowest upfront cost'],
+        ['Standard (South min)', '14.3 SEER2', '15.0 SEER', '7%–10%', 'Texas regulatory minimum'],
+        ['High efficiency', '15.2–16.0 SEER2', '16.0–16.8 SEER', '12%–18%', 'Tax credit eligibility (25C)'],
+        ['Premium', '17.0–19.0 SEER2', '18.0–20.0 SEER', '20%–30%', 'Maximum ROI for hot climates'],
+        ['Top tier (variable)', '20.0+ SEER2', '21.0+ SEER', '35%+', 'Ultra-quiet; humidity control'],
+      ],
+    },
+    sections: [
+      {
+        h2: 'Understanding the 2026 efficiency landscape',
+        body: [
+          'Choosing an air conditioner in 2026 is more involved than it was a few years ago. The industry has fully moved to <strong>SEER2 (Seasonal Energy Efficiency Ratio 2)</strong>, a stricter test that reflects real-world ductwork, and a federal mandate now requires new systems to use low-GWP <strong>A2L refrigerants</strong> such as R-454B or R-32. For the cost side of that refrigerant change, see our <a href="/guides/hvac-tax-credits-a2l-refrigerant-guide/">A2L refrigerant &amp; tax credit guide</a>.',
+        ],
+        blocks: [
+          {
+            type: 'highlight',
+            title: 'The "testing adjustment" fact',
+            text: 'SEER2 ratings are typically 4.5%–5% lower than their legacy SEER counterparts. This does not mean the units are less efficient — the test now applies higher external static pressure (0.1 to 0.5 in. water gauge) to better mimic how a system actually performs once connected to your home\u2019s ducts.',
+          },
+        ],
+      },
+      {
+        h2: 'Regional minimums: why location matters',
+        body: [
+          'The Department of Energy divides the U.S. into three regions with different minimum SEER2 requirements. Because AirProHQ currently focuses on <a href="/hvac/texas/">Texas</a>, it is worth noting Texas falls under the tougher Southern/Southwest standard.',
+        ],
+        blocks: [
+          {
+            type: 'bigStats',
+            cards: [
+              { title: 'Northern region', value: '13.4 SEER2', caption: 'Minimum for central air conditioners. Lower cooling demand allows a lower entry requirement.' },
+              { title: 'Southern region (Texas)', value: '14.3 SEER2', caption: 'Mandatory for AC systems under 45,000 BTU, reflecting long, intense cooling seasons.' },
+              { title: 'Southwest (dry)', value: '14.3 SEER2 + EER2', caption: 'Adds a separate EER2 requirement to guarantee performance during peak afternoon heat.' },
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'The 2026 refrigerant transition (A2L)',
+        blocks: [
+          {
+            type: 'alert',
+            label: 'Critical update',
+            text: 'The phase-out of R-410A is complete for new equipment. Most systems manufactured after January 1, 2026 use A2L refrigerants (R-454B or R-32), which require built-in leak-detection sensors.',
+          },
+        ],
+        list: [
+          '<strong>Efficiency gains:</strong> A2L systems are inherently more efficient, often adding a 5%–10% boost in thermodynamic performance over older R-410A models.',
+          '<strong>Safety features:</strong> because A2L refrigerants are mildly flammable, 2026 models include mandatory leak-detection sensors and mitigation boards.',
+          '<strong>Cost drivers:</strong> expect a $500–$1,000 premium for the added safety hardware — see our <a href="/guides/hvac-market-cost-drivers-2026/">2026 market cost drivers guide</a> for the full picture.',
+        ],
+      },
+      {
+        h2: 'Projected energy savings in hot climates',
+        body: [
+          'In markets like <a href="/hvac/texas/league-city/">League City</a>, <a href="/hvac/texas/galveston/">Galveston</a> and Pasadena, air conditioners run far more hours than the national average, which makes the jump from 14.3 SEER2 to 16.0 SEER2 much more financially attractive.',
+          'If you are replacing a 15-year-old unit (likely around 10 SEER by today\u2019s degraded standards), moving to roughly 15.2 SEER2 can cut a monthly cooling bill by 40%–50%. Over a 10-year lifespan, that saving often covers the entire equipment upgrade. For the full price picture, see our <a href="/guides/hvac-replacement-cost/">HVAC replacement cost guide</a>.',
+        ],
+      },
+      {
+        h2: 'How to maximize your ROI in 2026',
+        list: [
+          '<strong>Target the 16.0 SEER2 threshold:</strong> under the Inflation Reduction Act (25C), homeowners can claim up to $600 for high-efficiency central AC or up to $2,000 for heat pumps — most units must hit at least 16 SEER2 to qualify.',
+          '<strong>Check for local rebates:</strong> many utility providers offer instant rebates for variable-speed systems.',
+          '<strong>Vet your installer:</strong> a high-efficiency unit underperforms if the ductwork is not sized correctly — use our <a href="/guides/hiring-an-hvac-contractor/">guide to hiring an HVAC contractor</a>.',
+        ],
+        listType: 'ol',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is SEER2 better than SEER?',
+        a: 'It is more accurate rather than simply "better." SEER2 does not mean the machine is superior, but the rating gives a more realistic expectation of how the unit performs once connected to the restrictive ductwork in a real home.',
+      },
+      {
+        q: 'Can I still buy R-410A units in 2026?',
+        a: 'Manufacturers stopped producing R-410A systems at the end of 2024/2025, so limited "new old stock" may still exist. However, 2026 installations predominantly use A2L refrigerants, and choosing the new standard is advised for better long-term parts availability.',
+      },
+      {
+        q: 'What is the minimum SEER2 rating for Texas?',
+        a: 'In Texas, the minimum for a new central air conditioner under 5 tons is 14.3 SEER2. For larger residential systems it is 13.8 SEER2.',
+      },
+      {
+        q: 'How long does a 2026 SEER2 system last?',
+        a: 'With proper maintenance, a modern high-efficiency system should last 12 to 15 years. See our <a href="/guides/hvac-component-lifespan/">HVAC component lifespan guide</a> for a component-by-component breakdown.',
+      },
+    ],
+    cluster: [
+      'What SEER2 rating should I buy for my climate zone?',
+      'SEER2 vs EER2: what the second number means',
+      'Variable-speed vs single-stage AC: is the upgrade worth it?',
+      'How to read an HVAC efficiency label in 2026',
+    ],
+    related: ['hvac-tax-credits-a2l-refrigerant-guide', 'hvac-market-cost-drivers-2026', 'hvac-replacement-cost', 'hvac-component-lifespan'],
+  },
+  {
+    slug: 'hvac-glossary-2026',
+    pillar: true,
+    pillarLabel: '2026 Reference',
+    isGlossary: true,
+    title: "The Homeowner's HVAC Glossary: 30+ Terms for 2026",
+    h1: "The Homeowner's HVAC Dictionary (2026)",
+    description:
+      'A plain-English glossary of the HVAC terms that matter most in 2026 — A2L refrigerants, SEER2 standards, core hardware, indoor air quality and smart-home tech — so you know exactly what your technician means.',
+    keyword: 'hvac glossary',
+    datePublished: '2026-07-14',
+    dateModified: '2026-07-14',
+    readTime: 7,
+    quickAnswer:
+      'The HVAC industry changed more in 2026 than in the previous decade: R-410A refrigerant is being phased out in favor of mildly-flammable A2L refrigerants (R-454B, R-32), and efficiency is now measured on the stricter SEER2 scale. This glossary defines the terms homeowners run into most — from AFUE and Manual J to leak-mitigation systems and geofencing thermostats — in plain English.',
+    sections: [
+      {
+        h2: '2026 regulatory & refrigerant terms',
+        blocks: [
+          {
+            type: 'glossary',
+            terms: [
+              { term: 'A2L Refrigerants', badge: 'Critical 2026 term', def: 'A class of mildly-flammable, low-GWP refrigerants including R-454B and R-32 that replaced R-410A in systems manufactured after January 1, 2026.', note: 'Why it matters: nearly all new equipment now uses these.' },
+              { term: 'AIM Act', badge: 'Regulation', def: 'The American Innovation and Manufacturing Act, the federal law mandating the phase-down of HFC refrigerants.', note: 'Why it matters: this is the driving force behind the 2026 equipment changes.' },
+              { term: 'GWP (Global Warming Potential)', badge: 'Environmental', def: 'A measure of how much heat a refrigerant traps in the atmosphere. The 2026 limit for residential AC is a GWP of 700.', note: 'For reference: R-410A had a GWP of 2,088; R-454B is around 466.' },
+              { term: 'R-454B', badge: 'Refrigerant', def: 'The primary A2L refrigerant chosen by many major manufacturers, such as Carrier and Trane, for the 2026 transition.' },
+              { term: 'R-32', badge: 'Refrigerant', def: 'A single-component A2L refrigerant used heavily by Daikin and Goodman, chosen partly because it is easier to recycle.' },
+              { term: 'Leak Mitigation System', badge: 'Safety', def: 'Safety sensors and fans built into 2026 A2L units that activate automatically if a refrigerant leak is detected.' },
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Efficiency & performance ratings',
+        blocks: [
+          {
+            type: 'glossary',
+            terms: [
+              { term: 'SEER2', badge: 'Updated standard', def: 'Seasonal Energy Efficiency Ratio 2 — a stricter test that accounts for real-world duct static pressure.', note: 'SEER2 numbers run about 4.5% lower than legacy SEER, but the units are more efficient. See our <a href="/guides/seer2-efficiency-comparison-2026/">SEER2 comparison guide</a>.' },
+              { term: 'HSPF2', badge: 'Heating', def: 'Heating Seasonal Performance Factor 2 — the SEER2-equivalent rating for heat pumps in heating mode.' },
+              { term: 'BTU (British Thermal Unit)', badge: 'Measurement', def: 'The heat needed to raise one pound of water by one degree Fahrenheit; in HVAC it measures heating and cooling capacity.' },
+              { term: 'Manual J Calculation', badge: 'Sizing', def: 'The industry-standard protocol for calculating a home\u2019s precise heating/cooling load to size a system correctly.', note: 'Why it matters: it prevents oversizing, which causes short-cycling and humidity problems.' },
+              { term: 'AFUE', badge: 'Furnace', def: 'Annual Fuel Utilization Efficiency — the percentage of fuel a furnace converts to usable heat (96% AFUE means only 4% is lost).' },
+              { term: 'COP (Coefficient of Performance)', badge: 'Performance', def: 'A ratio of useful heating or cooling output to energy input; efficient heat pumps often have a COP of 3.0 or higher.' },
+              { term: 'Ton', badge: 'Capacity', def: 'A unit of cooling capacity equal to 12,000 BTUs per hour; most residential systems range from 1.5 to 5 tons.' },
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Core hardware & components',
+        blocks: [
+          {
+            type: 'glossary',
+            terms: [
+              { term: 'Compressor', badge: 'The heart', def: 'The pump inside the outdoor unit that circulates refrigerant through the system.' },
+              { term: 'Inverter / Variable Speed', badge: 'Advanced', def: 'A compressor that modulates its speed like a dimmer switch instead of running only fully on or off.', note: 'Why it matters: superior comfort and significantly lower energy bills.' },
+              { term: 'Condenser Coil', badge: 'Outdoor unit', def: 'The outdoor heat exchanger that releases heat collected from inside your home into the outside air.' },
+              { term: 'Evaporator Coil', badge: 'Indoor unit', def: 'The indoor coil where refrigerant absorbs heat from your air; it usually sits above the furnace or in the air handler.' },
+              { term: 'TXV (Thermostatic Expansion Valve)', badge: 'Control', def: 'A precision metering device that controls exactly how much refrigerant enters the evaporator coil based on demand.' },
+              { term: 'AHU (Air Handling Unit)', badge: 'Distribution', def: 'The indoor box containing the blower, heating/cooling elements and filter racks.' },
+              { term: 'Heat Pump', badge: 'Modern tech', def: 'A system that both heats and cools by reversing refrigerant flow — increasingly the default for new 2026 installs.' },
+              { term: 'Dual-Fuel System', badge: 'Hybrid', def: 'A system pairing an electric heat pump for mild weather with a gas furnace for extreme cold.' },
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Indoor air quality (IAQ)',
+        blocks: [
+          {
+            type: 'glossary',
+            terms: [
+              { term: 'MERV Rating', badge: 'Filtration', def: 'Minimum Efficiency Reporting Value, a 1–20 scale for how well a filter traps particles.', note: 'Pro tip: MERV 11–13 is the usual residential sweet spot.' },
+              { term: 'HEPA Filter', badge: 'Purification', def: 'High-Efficiency Particulate Air — traps 99.97% of particles as small as 0.3 microns.' },
+              { term: 'ERV (Energy Recovery Ventilator)', badge: 'Ventilation', def: 'Swaps stale indoor air for fresh outdoor air while recovering temperature and humidity to save energy.' },
+              { term: 'HRV (Heat Recovery Ventilator)', badge: 'Ventilation', def: 'Like an ERV but focused purely on heat transfer; best for colder climates where humidity is not the main concern.' },
+              { term: 'UV Germicidal Lights', badge: 'Sanitization', def: 'Ultraviolet lights installed in the system to kill mold, bacteria and viruses on the coils or in the air stream.' },
+              { term: 'Whole-Home Dehumidifier', badge: 'Comfort', def: 'An integrated system that removes excess moisture, letting you feel cooler at higher thermostat settings.' },
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Smart tech & airflow',
+        blocks: [
+          {
+            type: 'glossary',
+            terms: [
+              { term: 'AI Predictive Maintenance', badge: '2026 trend', def: 'Sensor-equipped systems that use AI to flag a failing component (like a capacitor) before the system breaks down.' },
+              { term: 'Zoning System', badge: 'Efficiency', def: 'Dampers in the ductwork that let you control the temperature of different rooms or zones independently.' },
+              { term: 'Communicating System', badge: 'Control', def: 'HVAC components that talk to each other digitally to optimize performance, beyond simple 24V signals.' },
+              { term: 'Static Pressure', badge: 'Ductwork', def: 'The resistance to airflow inside ductwork. Too high, and the system is effectively breathing through a straw.' },
+              { term: 'Geofencing', badge: 'Convenience', def: 'A smart-thermostat feature that uses your phone\u2019s GPS to adjust settings automatically as you leave or approach home.' },
+              { term: 'Energy Star 6.1', badge: 'Certification', def: 'The newest 2026 Energy Star tier, indicating a unit meets strict EPA efficiency and environmental criteria.' },
+            ],
+          },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Do I have to replace my R-410A system in 2026?',
+        a: 'No. You can keep using and repairing an existing R-410A system. However, as the EPA phases down the refrigerant supply, R-410A repair costs are likely to rise significantly over the next few years.',
+      },
+      {
+        q: 'Is the new A2L refrigerant dangerous because it is "mildly flammable"?',
+        a: 'No. A2L refrigerants are very difficult to ignite, and 2026-compliant systems include built-in safety sensors and leak-mitigation systems that make them safe for residential use.',
+      },
+      {
+        q: 'Why is SEER2 different from the old SEER rating?',
+        a: 'The old SEER test did not account for the real static pressure in most home duct systems. SEER2 uses much higher static pressure during testing, giving a rating that better reflects real-world performance.',
+      },
+      {
+        q: 'Where can I find a pro who understands these 2026 standards?',
+        a: 'Look for a contractor trained in A2L handling and SEER2 requirements. Our <a href="/guides/hiring-an-hvac-contractor/">hiring guide</a> has a checklist of questions to ask before signing a contract.',
+      },
+    ],
+    cluster: [
+      'A2L refrigerant safety: what homeowners should know',
+      'MERV vs HEPA: which air filter do you actually need?',
+      'What is a communicating HVAC system, and is it worth it?',
+      'Heat pump vs dual-fuel: choosing for your climate',
+    ],
+    related: ['seer2-efficiency-comparison-2026', 'hvac-tax-credits-a2l-refrigerant-guide', 'hvac-component-lifespan', 'hiring-an-hvac-contractor'],
+  },
 ];
 
 export function getGuide(slug) {

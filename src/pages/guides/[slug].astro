@@ -5,7 +5,7 @@ import AdSlot from '../../components/AdSlot.astro';
 import { SITE } from '../../lib/site.js';
 import { guides, getGuide } from '../../lib/guides.js';
 import {
-  breadcrumbSchema, faqSchema, articleSchema,
+  breadcrumbSchema, faqSchema, articleSchema, definedTermSetSchema,
 } from '../../lib/schema.js';
 
 export function getStaticPaths() {
@@ -31,6 +31,11 @@ const schemas = [
   }),
   faqSchema(g.faqs),
 ];
+
+// Glossary pages also emit a DefinedTermSet so AI answer engines can
+// extract canonical term definitions.
+const glossarySchema = definedTermSetSchema(g, url);
+if (glossarySchema) schemas.push(glossarySchema);
 
 const related = (g.related || []).map(getGuide).filter(Boolean);
 ---
@@ -174,6 +179,18 @@ const related = (g.related || []).map(getGuide).filter(Boolean);
                       </div>
                     ))}
                   </div>
+                )}
+                {b.type === 'glossary' && (
+                  <dl class="glossary-grid">
+                    {b.terms.map((t) => (
+                      <div class="glossary-card">
+                        {t.badge && <span class={`glossary-badge${/critical|updated|2026 trend|2026 term/i.test(t.badge) ? ' glossary-badge-critical' : ''}`}>{t.badge}</span>}
+                        <dt class="glossary-term">{t.term}</dt>
+                        <dd class="glossary-def" set:html={t.def} />
+                        {t.note && <p class="glossary-note" set:html={t.note} />}
+                      </div>
+                    ))}
+                  </dl>
                 )}
               </>
             ))}

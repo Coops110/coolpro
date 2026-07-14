@@ -283,6 +283,17 @@ img { max-width: 100%; display: block; }
 .highlight-box h3 { font-family: 'Fraunces', serif; font-size: 1.1rem; margin: 0 0 .6rem; color: var(--ink); }
 .highlight-box p { margin: 0; color: var(--ink-soft); }
 
+/* ── GLOSSARY (definition cards) ──────────────────────────── */
+.glossary-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem; margin: 1.5rem 0 2rem; }
+.glossary-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; transition: transform .18s, box-shadow .18s; }
+.glossary-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.glossary-badge { display: inline-block; font-family: 'Archivo', sans-serif; font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; background: rgba(14,124,134,.12); color: var(--teal-dark); padding: .2rem .55rem; border-radius: 6px; margin-bottom: .65rem; }
+.glossary-badge-critical { background: rgba(228,87,46,.12); color: var(--ember-dark); }
+.glossary-term { font-family: 'Fraunces', serif; font-weight: 600; font-size: 1.2rem; color: var(--ink); margin: 0 0 .5rem; }
+.glossary-def { margin: 0; color: var(--ink-soft); font-size: .95rem; line-height: 1.55; }
+.glossary-note { margin: .85rem 0 0; padding-top: .7rem; border-top: 1px solid var(--line); font-size: .85rem; font-style: italic; color: var(--muted); }
+.glossary-note a { font-style: normal; }
+
 /* ── UTILITIES ───────────────────────────────────────────── */
 .text-center { text-align: center; }
 .mt-1 { margin-top: .5rem; } .mt-2 { margin-top: 1rem; } .mt-3 { margin-top: 1.5rem; } .mt-4 { margin-top: 2rem; }

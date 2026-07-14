@@ -130,6 +130,38 @@ export function faqSchema(faqs) {
   };
 }
 
+// ── DefinedTermSet (glossary guides) ───────────────────────
+// Pulls every glossary block out of a guide's sections and emits a
+// schema.org DefinedTermSet. This is the markup AI answer engines
+// (Perplexity, ChatGPT browsing, Google AI Overviews) use to lift
+// canonical definitions, so it's the single biggest LLM-visibility win
+// for a dictionary-style page.
+export function definedTermSetSchema(guide, url) {
+  const terms = [];
+  for (const s of guide.sections || []) {
+    for (const b of s.blocks || []) {
+      if (b.type === 'glossary') {
+        for (const t of b.terms || []) {
+          terms.push({
+            '@type': 'DefinedTerm',
+            name: stripHtml(t.term),
+            description: stripHtml(t.def),
+          });
+        }
+      }
+    }
+  }
+  if (!terms.length) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTermSet',
+    name: guide.title,
+    description: guide.description,
+    url,
+    hasDefinedTerm: terms,
+  };
+}
+
 // ── Article (pillar guides) ────────────────────────────────
 export function articleSchema({ title, description, url, datePublished, dateModified }) {
   return {
