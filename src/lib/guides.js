@@ -78,7 +78,7 @@ export const guides = [
       'What SEER2 rating should I buy?',
       'HVAC financing & rebates by state',
     ],
-    related: ['ac-repair-cost', 'furnace-replacement-cost', 'hiring-an-hvac-contractor', 'hvac-component-lifespan'],
+    related: ['ac-repair-cost', 'furnace-replacement-cost', 'hiring-an-hvac-contractor', 'hvac-component-lifespan', 'hvac-tax-credits-a2l-refrigerant-guide', 'hvac-market-cost-drivers-2026'],
   },
 
   {
@@ -136,7 +136,7 @@ export const guides = [
       'AC capacitor replacement: signs & cost',
       'How much refrigerant recharge costs',
     ],
-    related: ['hvac-replacement-cost', 'furnace-replacement-cost', 'hvac-component-lifespan'],
+    related: ['hvac-replacement-cost', 'furnace-replacement-cost', 'hvac-component-lifespan', 'hvac-tax-credits-a2l-refrigerant-guide', 'hvac-market-cost-drivers-2026'],
   },
 
   {
@@ -186,7 +186,7 @@ export const guides = [
       'What AFUE rating do I need?',
       'Furnace not igniting: causes & fixes',
     ],
-    related: ['hvac-replacement-cost', 'ac-repair-cost', 'hvac-component-lifespan'],
+    related: ['hvac-replacement-cost', 'ac-repair-cost', 'hvac-component-lifespan', 'hvac-tax-credits-a2l-refrigerant-guide', 'hvac-market-cost-drivers-2026'],
   },
 
   {
@@ -242,7 +242,7 @@ export const guides = [
       'Questions to ask before an HVAC install',
       'HVAC maintenance plans: worth it?',
     ],
-    related: ['hvac-replacement-cost', 'ac-repair-cost', 'furnace-replacement-cost', 'hvac-component-lifespan'],
+    related: ['hvac-replacement-cost', 'ac-repair-cost', 'furnace-replacement-cost', 'hvac-component-lifespan', 'hvac-tax-credits-a2l-refrigerant-guide', 'hvac-market-cost-drivers-2026'],
   },
   {
     slug: 'hvac-component-lifespan',
@@ -385,7 +385,218 @@ export const guides = [
       'Signs your AC compressor is failing',
       '10 SEER vs 17 SEER2: real energy bill comparison',
     ],
-    related: ['hvac-replacement-cost', 'ac-repair-cost', 'furnace-replacement-cost', 'hiring-an-hvac-contractor'],
+    related: ['hvac-replacement-cost', 'ac-repair-cost', 'furnace-replacement-cost', 'hiring-an-hvac-contractor', 'hvac-tax-credits-a2l-refrigerant-guide', 'hvac-market-cost-drivers-2026'],
+  },
+  {
+    slug: 'hvac-tax-credits-a2l-refrigerant-guide',
+    pillar: true,
+    pillarLabel: '2026 Industry Report',
+    title: 'HVAC Tax Credits, Rebates & A2L Refrigerant Costs (2026 Guide)',
+    h1: '2026 HVAC Costs: A2L Refrigerants, Tax Credits & What to Expect',
+    description:
+      'Why HVAC costs are climbing in 2026 because of the A2L refrigerant transition, and how federal tax credits and rebates (25C, HEEHRA) can offset the price of a new system.',
+    keyword: 'hvac tax credits and a2l refrigerant costs',
+    datePublished: '2026-07-14',
+    dateModified: '2026-07-14',
+    readTime: 9,
+    heroImage: {
+      src: '/images/guides/hvac-tax-credits-a2l-cost-infographic.png',
+      alt: 'Infographic showing 2026 HVAC industry stats: 15-25 year average lifespan, $5K-$22K replacement cost, and 30% cost increase from the A2L refrigerant transition',
+      caption: 'National 2026 snapshot: lifespan, replacement cost, and the A2L-driven cost increase.',
+    },
+    quickAnswer:
+      'The HVAC industry hit a major shift in 2026: the EPA phase-down of R-410A refrigerant means nearly all new systems now use A2L refrigerants (R-454B or R-32), pushing equipment costs up roughly 30% versus legacy units. A full replacement now runs $5,000–$22,000 depending on system type. Federal tax credits (up to $2,000 via 25C) and rebates (up to $8,000 via HEEHRA) can offset a meaningful part of that increase.',
+    sections: [
+      {
+        h2: 'The 2026 HVAC reality check',
+        body: [
+          'As of July 2026, the HVAC industry is navigating its biggest shift in decades. The phase-out of R-410A refrigerant in favor of mildly-flammable A2L refrigerants (R-454B and R-32) has changed the rules on maintenance and replacement costs. AirProHQ tracks these shifts so homeowners are not caught off guard by rising equipment costs or a shortened system lifespan from improper installation.',
+        ],
+        blocks: [
+          {
+            type: 'bigStats',
+            cards: [
+              { value: '15–25', label: 'Years avg. lifespan', caption: 'Typical range for major components with proper maintenance.' },
+              { value: '$5K–$22K', label: 'Replacement cost', caption: '2026 total project cost including hardware, labor and new safety sensors.' },
+              { value: '30%', label: 'Cost increase', caption: 'Average price jump for A2L-compliant systems vs. legacy units.' },
+            ],
+          },
+          {
+            type: 'p',
+            text: 'For a full year-by-year breakdown of how long each HVAC component actually lasts, see our <a href="/guides/hvac-component-lifespan/">component lifespan guide</a> — this article focuses on what is driving 2026 pricing and how to offset it.',
+          },
+        ],
+      },
+      {
+        h2: 'The A2L factor: why costs are climbing',
+        blocks: [
+          {
+            type: 'alert',
+            label: 'Critical update',
+            text: 'As of 2026, EPA regulations have restricted production of R-410A. Nearly all new systems now use A2L refrigerants, which require specialized leak-detection sensors and handling equipment.',
+          },
+          {
+            type: 'p',
+            text: 'It used to be common to replace just the outdoor AC unit while keeping the existing indoor furnace or coil. In 2026, that kind of partial replacement is largely gone. A2L refrigerants run at higher pressures and need specific lubricants — mixing an old coil with a new condenser voids the warranty and can cause the system to fail within months.',
+          },
+        ],
+        list: [
+          '<strong>Leak-detection sensors:</strong> mandatory in new systems to detect mildly flammable A2L refrigerants, adding roughly $500–$1,000 to equipment cost.',
+          '<strong>Mitigation boards:</strong> electronic controllers that automatically shut the system down and run the blower if a leak is detected.',
+          '<strong>Upgraded service tools:</strong> technicians now need specialized, spark-proof gauges to safely service 2026-era units.',
+        ],
+      },
+      {
+        h2: '2026 replacement cost estimates',
+        body: [
+          'Labor shortages and material costs continue to drive pricing. Below are national averages for full installations at current 2026 market rates — for a full component-by-component breakdown, see our <a href="/guides/hvac-replacement-cost/">HVAC replacement cost guide</a>.',
+        ],
+        blocks: [
+          {
+            type: 'bigStats',
+            cards: [
+              { title: 'Central AC & gas furnace', value: '$10,000–$18,000', caption: 'Includes outdoor unit, indoor coil, furnace and basic duct modifications.' },
+              { title: 'Heat pump system', value: '$8,000–$16,000', caption: 'Before federal tax credits. High-efficiency cold-climate models can exceed $20,000.' },
+              { title: 'A2L refrigerant recharge', value: '$600–$1,200', caption: 'Servicing a leak on an R-454B system now runs 20–30% more than legacy R-410A.' },
+            ],
+          },
+          {
+            type: 'highlight',
+            title: 'Legacy system warning (R-410A)',
+            text: 'A system installed between 2010 and 2024 most likely uses R-410A. Recharging these systems has seen a 40–70% price spike as the supply of the old refrigerant is legally restricted. In some cases an <a href="/guides/ac-repair-cost/">AC repair</a> involving refrigerant can cost nearly as much as a down payment on a new system.',
+          },
+        ],
+      },
+      {
+        h2: 'Reducing the burden: tax credits and rebates',
+        body: [
+          'Equipment costs are higher, but the federal Inflation Reduction Act (IRA) provides meaningful relief for homeowners upgrading to high-efficiency systems in 2026.',
+        ],
+        list: [
+          '<strong>25C tax credit:</strong> claim 30% of project cost, capped at $2,000 a year for heat pumps or $600 for high-efficiency central AC.',
+          '<strong>HEEHRA rebates:</strong> depending on state and household income, point-of-sale rebates of up to $8,000 may be available.',
+          '<strong>Utility incentives:</strong> many local providers in markets like Houston or <a href="/hvac/texas/galveston/">Galveston</a> offer $500–$1,500 rebates for SEER2 ratings of 17.0+.',
+        ],
+      },
+      {
+        h2: 'Our methodology',
+        body: [
+          'This guide is compiled from four sources, kept current for the 2026 market:',
+        ],
+        list: [
+          '<strong>Department of Energy (DOE):</strong> 2026 efficiency mandates and A2L transition guidelines.',
+          '<strong>EPA:</strong> refrigerant phase-down schedules.',
+          '<strong>Contractor survey data:</strong> pricing gathered from our directory of <a href="/hvac/texas/">Texas HVAC contractors</a> and national partners.',
+          '<strong>Manufacturer pricing:</strong> MSRP shifts from major brands including Trane, Carrier and Rheem for A2L-compliant hardware.',
+        ],
+        listType: 'ol',
+      },
+    ],
+    faqs: [
+      {
+        q: 'Is my old R-410A system illegal to use in 2026?',
+        a: 'No. You can keep using and maintaining your existing system. The cost of R-410A refrigerant for repairs will keep rising as supply is phased out, and if a major component like the compressor fails, replacement usually becomes the only viable option.',
+      },
+      {
+        q: 'What is a SEER2 rating and why does it matter for cost?',
+        a: 'SEER2 is the current efficiency standard. Systems with higher SEER2 ratings (18+) cost more upfront but qualify for larger federal tax credits and have the lowest monthly running costs.',
+      },
+      {
+        q: 'Can I just replace my evaporator coil with an A2L-ready one?',
+        a: 'Usually not. Because the new refrigerants behave differently, the indoor coil and outdoor condenser need to be matched, so most 2026 installations require a full system change-out for safety and warranty compliance.',
+      },
+      {
+        q: 'How do I find a contractor who knows how to handle A2L refrigerants?',
+        a: 'Look for technicians with updated EPA Section 608 certification that covers A2L handling. Our <a href="/guides/hiring-an-hvac-contractor/">hiring guide</a> has a checklist of questions to ask before signing a contract.',
+      },
+    ],
+    cluster: [
+      '25C tax credit vs. HEEHRA rebate: which applies to you?',
+      'State-by-state HVAC rebate finder',
+      'A2L refrigerant safety: what homeowners should know',
+      'How to budget for a full HVAC change-out in 2026',
+    ],
+    related: ['hvac-component-lifespan', 'hvac-replacement-cost', 'ac-repair-cost', 'furnace-replacement-cost'],
+  },
+  {
+    slug: 'hvac-market-cost-drivers-2026',
+    pillar: true,
+    pillarLabel: '2026 Market Report',
+    title: "Why HVAC Costs Spiked in 2026: Tariffs, Materials & Market Data",
+    h1: "2026 HVAC Market Snapshot: What's Really Driving Costs Up",
+    description:
+      'Why a full HVAC system now costs $11,590–$14,100 nationally — tariffs, material inflation, the A2L refrigerant premium and SEER2 mandates, explained with 2026 market data.',
+    keyword: 'why is hvac so expensive 2026',
+    datePublished: '2026-07-14',
+    dateModified: '2026-07-14',
+    readTime: 8,
+    heroImage: {
+      src: '/images/guides/hvac-market-cost-drivers-infographic.png',
+      alt: 'Infographic showing 2026 HVAC market snapshot: $11,590-$14,100 average full system cost, 25% refrigerant premium, 30% lower energy bills with SEER2, and $225/year average maintenance plan',
+      caption: "2026 market snapshot: what's pushing HVAC costs higher, and where the savings are.",
+    },
+    quickAnswer:
+      "A full HVAC system now averages $11,590–$14,100 nationally in 2026, up sharply from a few years ago. Three forces are driving it: the mandatory shift to A2L refrigerants (a 20–30% equipment premium), stricter SEER2 efficiency rules, and volatile material costs — including a 145% tariff on certain imported components and 10–15% annual inflation in specialized labor. Upgrading to a SEER2-compliant system can offset some of this with roughly 30% lower energy bills.",
+    sections: [
+      {
+        h2: '2026 HVAC market snapshot',
+        body: [
+          "If you haven't replaced an HVAC system since 2020, current pricing can be a shock. Several forces have converged at once to push the market to these levels.",
+        ],
+        blocks: [
+          {
+            type: 'bigStats',
+            cards: [
+              { value: '$11,590–$14,100', label: 'Avg. full system cost', caption: 'National average for a 2,000–2,500 sq ft home.' },
+              { value: '+25%', label: 'Refrigerant premium', caption: 'A2L-compliant systems vs. legacy R-410A equipment.' },
+              { value: '30% lower', label: 'Energy bills (SEER2)', caption: 'Typical savings upgrading from a 10-year-old system.' },
+              { value: '$225 / yr', label: 'Avg. maintenance plan', caption: 'Typical cost of an annual service agreement.' },
+            ],
+          },
+        ],
+      },
+      {
+        h2: 'Three forces pushing prices up',
+        body: [
+          '<strong>The A2L refrigerant transition.</strong> As of January 1, 2026, newly manufactured residential AC systems must use A2L refrigerants such as R-454B or R-32. These have roughly 78% lower global warming potential than outgoing R-410A, but being mildly flammable, they require safety sensors, redesigned compressors and specialized technician training — a 20–30% price premium over legacy units. See our <a href="/guides/hvac-tax-credits-a2l-refrigerant-guide/">A2L refrigerant and tax credit guide</a> for the full breakdown, including how federal incentives can offset it.',
+          '<strong>SEER2 efficiency mandates.</strong> The current efficiency standard, SEER2, uses a more rigorous test that mirrors real-world duct pressure. Units built to this standard cost more to manufacture, but can cut monthly cooling bills by roughly 30% versus a 10-year-old system.',
+          '<strong>Material inflation and tariffs.</strong> Copper, steel and aluminum prices remain volatile, and a 145% tariff on specific imported components — combined with 10–15% annual inflation in specialized HVAC labor — has pushed even a simple, single-component job into the $5,000+ range.',
+        ],
+      },
+      {
+        h2: 'One item missing from most cost guides: whole-home dehumidifiers',
+        body: [
+          'Beyond the core system, more 2026 installs are pairing in a whole-home dehumidifier — typically $2,100–$4,500 installed, with an 8–12 year lifespan. It is a smaller line item, but worth budgeting for if humidity control has been a persistent issue in your home.',
+        ],
+      },
+      {
+        h2: 'Repair or replace?',
+        body: [
+          'We cover the full repair-vs-replace formula, with a worked example, in our <a href="/guides/hvac-component-lifespan/">HVAC component lifespan guide</a> — worth reading before you commit to either option. As a quick gut-check: a unit over 12 years old, needing a compressor or coil, or still running on discontinued R-22 refrigerant, usually favors replacement. A unit under 8 years old with a simple electrical fault (capacitor, contactor) and a history of annual maintenance usually favors repair.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Why is my quote so much higher than my neighbor's was a few years ago?",
+        a: 'Costs have spiked from the combination of the 2026 EPA refrigerant mandate, a 145% tariff on specific imported materials, and the added complexity of SEER2-compliant hardware — not any one factor alone.',
+      },
+      {
+        q: 'Are there incentives for switching to a heat pump?',
+        a: 'Yes — many homeowners qualify for federal tax credits and utility rebates that can offset $2,000 or more of the installation cost. See our <a href="/guides/hvac-tax-credits-a2l-refrigerant-guide/">tax credits and rebates guide</a> for the current 2026 amounts and eligibility.',
+      },
+      {
+        q: 'Is a home maintenance agreement worth the $225 a year?',
+        a: 'Usually, yes. Annual maintenance catches small issues (like a failing capacitor) before they become expensive repairs, and most manufacturer warranties require documented annual service to stay valid.',
+      },
+    ],
+    cluster: [
+      'Copper and steel price trends and what they mean for HVAC quotes',
+      'Whole-home dehumidifier cost and buying guide',
+      'HVAC maintenance plans: what should be included',
+      '145% tariff explained: which HVAC parts are affected',
+    ],
+    related: ['hvac-component-lifespan', 'hvac-tax-credits-a2l-refrigerant-guide', 'hvac-replacement-cost', 'ac-repair-cost'],
   },
 ];
 

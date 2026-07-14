@@ -127,17 +127,56 @@ const related = (g.related || []).map(getGuide).filter(Boolean);
         </table>
       )}
 
-      <!-- Body sections — body/list items may contain inline HTML (links) -->
+      <!-- Body sections — body/list items may contain inline HTML (links).
+           `blocks` (optional) lets a section interleave paragraphs, lists,
+           alerts, highlights and big-stat grids in any order; the older
+           `body`/`list` shorthand still works for simpler sections. -->
       <div class="prose">
         {g.sections.map((s) => (
           <>
             <h2>{s.h2}</h2>
             {s.body && s.body.map((p) => <p set:html={p} />)}
-            {s.list && (
-              <ul>
-                {s.list.map((li) => <li set:html={li} />)}
-              </ul>
+            {s.list && !s.listType && (
+              <ul>{s.list.map((li) => <li set:html={li} />)}</ul>
             )}
+            {s.list && s.listType === 'ol' && (
+              <ol>{s.list.map((li) => <li set:html={li} />)}</ol>
+            )}
+            {s.blocks && s.blocks.map((b) => (
+              <>
+                {b.type === 'p' && <p set:html={b.text} />}
+                {b.type === 'list' && !b.ordered && (
+                  <ul>{b.items.map((li) => <li set:html={li} />)}</ul>
+                )}
+                {b.type === 'list' && b.ordered && (
+                  <ol>{b.items.map((li) => <li set:html={li} />)}</ol>
+                )}
+                {b.type === 'alert' && (
+                  <div class="alert-box">
+                    <span class="alert-label">{b.label || 'Critical update'}</span>
+                    <p set:html={b.text} />
+                  </div>
+                )}
+                {b.type === 'highlight' && (
+                  <div class="highlight-box">
+                    {b.title && <h3>{b.title}</h3>}
+                    <p set:html={b.text} />
+                  </div>
+                )}
+                {b.type === 'bigStats' && (
+                  <div class="big-stat-grid">
+                    {b.cards.map((c) => (
+                      <div class="big-stat-card">
+                        {c.title && <div class="big-stat-card-title">{c.title}</div>}
+                        <span class="big-stat-value">{c.value}</span>
+                        {c.label && <span class="big-stat-label">{c.label}</span>}
+                        {c.caption && <p class="big-stat-caption">{c.caption}</p>}
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </>
+            ))}
           </>
         ))}
       </div>
