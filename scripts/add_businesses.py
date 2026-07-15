@@ -11,6 +11,13 @@ USAGE
 
   Optional flags:
     --dry-run        Show what WOULD change, write nothing
+    --draft          Add new businesses as DRAFT (published: false) — they
+                      are written to businesses.json but excluded from
+                      cities.json, so no page/route is generated for them
+                      and they stay invisible on the live site. Use this
+                      when expanding into a new city you don't want to go
+                      live until the full dataset for that city is in.
+                      Run publish_city.py once a city is ready to go live.
     --data-dir PATH  Path to the folder containing businesses.json /
                       cities.json (default: src/data)
 
@@ -21,12 +28,15 @@ WHAT IT DOES
   3. Merges with the existing businesses.json:
        - A business already present (matched by name + city + state)
          is SKIPPED — existing data wins, nothing is overwritten.
-       - Everything else is ADDED.
+       - Everything else is ADDED (as draft if --draft is passed).
   4. Rebuilds cities.json (counts / avg rating / total reviews) from
-     the full merged business list, so new cities/states appear
-     automatically — no manual editing needed.
+     only the PUBLISHED businesses in the merged list. A city with zero
+     published businesses does not appear in cities.json at all, which
+     means no city/state page or sitemap/llms.txt entry is generated for
+     it — the standard way this site treats "not live yet".
   5. Prints a summary: how many rows read, how many were duplicates,
-     how many were newly added, and which new cities/states appeared.
+     how many were newly added (and whether as draft), which new
+     cities/states appeared (live) or are staged as draft.
 
 Because state/city pages are derived entirely from this data (see
 src/lib/data.js), rebuilding the Astro site after running this script
@@ -82,7 +92,7 @@ def load_source(xlsx_path):
     return df
 
 
-def normalize_row(r, seen_slugs):
+def normalize_row(r, seen_slugs, draft=False):
     hours = None
     if pd.notna(r['working_hours']) and r['working_hours']:
         try:
@@ -116,7 +126,7 @@ def normalize_row(r, seen_slugs):
 
     phone = str(r['phone']) if pd.notna(r['phone']) else ''
 
-    return {
+    record = {
         'slug': base_slug,
         'name': str(r['name']).strip(),
         'phone': phone,
@@ -141,6 +151,9 @@ def normalize_row(r, seen_slugs):
         'hours': hours,
         'open24': is_24,
     }
+    if draft:
+        record['published'] = False
+    return record
 
 
 def dedupe_key(biz):
@@ -149,9 +162,21 @@ def dedupe_key(biz):
     return (biz['name'].strip().lower(), biz['citySlug'], biz['stateSlug'])
 
 
+def is_published(biz):
+    # Absence of the field means published (keeps all pre-existing
+    # records, which never had this field, live with no migration needed).
+    return biz.get('published', True) is not False
+
+
 def rebuild_cities(businesses):
+    """Rebuilds cities.json from PUBLISHED businesses only. A city with
+    zero published businesses is omitted entirely, which is what keeps
+    draft-only cities off every generated page, the sitemap, and llms.txt
+    (all of which derive from cities.json / getAllCities())."""
     grouped = defaultdict(lambda: {'count': 0, 'ratings': [], 'reviews': 0})
     for b in businesses:
+        if not is_published(b):
+            continue
         k = (b['stateSlug'], b['stateCode'], b['state'], b['citySlug'], b['city'])
         g = grouped[k]
         g['count'] += 1
@@ -176,6 +201,9 @@ def main():
     ap.add_argument('xlsx_path', help='Path to the new Outscraper .xlsx export')
     ap.add_argument('--data-dir', default='src/data', help='Folder with businesses.json / cities.json')
     ap.add_argument('--dry-run', action='store_true', help='Preview changes without writing files')
+    ap.add_argument('--draft', action='store_true',
+                     help='Add new businesses as draft (published: false) — invisible on the live '
+                          'site until you run publish_city.py')
     args = ap.parse_args()
 
     data_dir = Path(args.data_dir)
@@ -202,7 +230,7 @@ def main():
     new_records = []
     skipped_dupes = []
     for _, row in df.iterrows():
-        biz = normalize_row(row, seen_slugs)
+        biz = normalize_row(row, seen_slugs, draft=args.draft)
         k = dedupe_key(biz)
         if k in existing_keys:
             skipped_dupes.append(biz['name'])
@@ -221,18 +249,29 @@ def main():
     new_state_keys = {c[0] for c in new_city_keys}
     brand_new_states = new_state_keys - old_state_keys
 
+    # Cities touched by this batch that are STILL not live (all-draft, or
+    # draft additions to a city that didn't exist before at all)
+    touched_city_keys = {(b['stateSlug'], b['citySlug']) for b in new_records}
+    draft_only_cities = touched_city_keys - new_city_keys
+
     print()
     print("── SUMMARY ─────────────────────────────────────")
-    print(f"  Added:            {len(new_records)} new businesses")
+    label = "DRAFT businesses" if args.draft else "new businesses"
+    print(f"  Added:            {len(new_records)} {label}")
     print(f"  Skipped (dupes):  {len(skipped_dupes)} already in the directory")
-    print(f"  Total after run:  {len(merged)} businesses")
+    print(f"  Total after run:  {len(merged)} businesses ({sum(1 for b in merged if is_published(b))} published)")
     if brand_new_cities:
         names = sorted({b['city'] + ', ' + b['stateCode'] for b in new_records
                          if (b['stateSlug'], b['citySlug']) in brand_new_cities})
-        print(f"  New cities:       {', '.join(names)}")
+        print(f"  New cities (LIVE): {', '.join(names)}")
     if brand_new_states:
         names = sorted({b['state'] for b in new_records if b['stateSlug'] in brand_new_states})
-        print(f"  New states:       {', '.join(names)}")
+        print(f"  New states (LIVE): {', '.join(names)}")
+    if draft_only_cities:
+        names = sorted({b['city'] + ', ' + b['stateCode'] for b in new_records
+                         if (b['stateSlug'], b['citySlug']) in draft_only_cities})
+        print(f"  Staged as DRAFT (not live yet): {', '.join(names)}")
+        print(f"  → Run publish_city.py once each city's dataset is complete.")
     if skipped_dupes:
         preview = ', '.join(skipped_dupes[:5])
         more = f" (+{len(skipped_dupes) - 5} more)" if len(skipped_dupes) > 5 else ''
@@ -251,3 +290,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

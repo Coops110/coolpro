@@ -1,5 +1,13 @@
-import businesses from '../data/businesses.json';
+import allBusinesses from '../data/businesses.json';
 import cities from '../data/cities.json';
+
+// Businesses can be staged as drafts (published: false) by
+// add_businesses.py --draft when expanding into a new city that isn't
+// ready to go live yet. Filtering here — the single import point for
+// businesses.json — means every getter below, and therefore every page,
+// the sitemap, and llms.txt, is automatically draft-safe with no need
+// to remember to filter in each individual file.
+const businesses = allBusinesses.filter((b) => b.published !== false);
 
 // ── BUSINESSES ──────────────────────────────────────────────
 export function getAllBusinesses() {
